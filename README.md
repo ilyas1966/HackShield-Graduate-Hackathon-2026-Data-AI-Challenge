@@ -1,8 +1,69 @@
 # VeriClaim Hackathon
 
-VeriClaim est un prototype de tri et d'arbitrage de sinistres d'assurance. Le systeme recoit un dossier de sinistre automobile et produit une decision traceable, un score de risque de fraude et un projet de lettre.
+VeriClaim est un prototype de tri et d'arbitrage de sinistres d'assurance. La CLI traite un dossier automobile et produit une décision traçable, un score de risque et, si nécessaire, une demande de revue humaine.
 
 Ce depot est le kit de depart des equipes. Il contient le sujet, le perimetre recommande, les contrats d'echange, un dossier de demonstration et la grille d'evaluation.
+
+## Exécuter les quatre dossiers en local
+
+Depuis la racine du dépôt, avec Python 3.10 ou ultérieur, installer les dépendances de validation et de lecture des images. Le traitement des dossiers fonctionne ensuite hors ligne.
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m vericlaim run CLM-SYN-001 --save-store /tmp/vericlaim-001.json
+python -m vericlaim run CLM-SYN-002
+python -m vericlaim run CLM-SYN-003
+python -m vericlaim run CLM-SYN-004
+python -m vericlaim replay /tmp/vericlaim-001.json
+python -m unittest discover -s tests -v
+```
+
+Pour traiter le dossier autonome fourni par les organisateurs et rejouer la décision hors ligne :
+
+```sh
+python -m vericlaim run CLM-DEMO-001 --dataset data/sample-claim --save-store /tmp/vericlaim-demo-001.json
+python -m vericlaim replay /tmp/vericlaim-demo-001.json
+```
+
+Le dossier indique une franchise de 300 € mais ne fournit ni période de validité ni texte des clauses. La décision demande une revue humaine et conserve le devis et les pièces visuelles.
+
+Chaque commande de traitement écrit une décision JSON sur la sortie standard. Une erreur de validation produit une erreur JSON sur la sortie d'erreur et un code de sortie non nul. Une demande de revue humaine est un résultat valide. L'option `--dataset CHEMIN` de la commande `run` permet d'utiliser une copie du dossier `data/synthetic-dataset` en conservant ses liens relatifs vers les pièces.
+
+| Dossier synthétique | Décision attendue | Justification |
+| --- | --- | --- |
+| `CLM-SYN-001` | `covered` / `automatic`, 1 550 € | Le devis de 1 850 € corrobore la déclaration. La police prévoit une franchise de 300 €. Clauses C-01 et C-05. |
+| `CLM-SYN-002` | `undetermined` / `human_review` | Le formulaire déclare 4 200 € et le devis manque. Le risque reste indéterminé. Clause C-03. |
+| `CLM-SYN-003` | `undetermined` / `fraud_review`, risque élevé | Le formulaire déclare 9 800 €, le devis indique 1 850 € et sa date précède le sinistre de sept jours. Un spécialiste examine ces deux incohérences. Clauses C-01 et C-04. |
+| `CLM-SYN-004` | `not_covered` / `automatic`, risque faible | La déclaration décrit une panne moteur sans collision. La police couvre la responsabilité civile et la clause C-02 exclut cette panne de la garantie collision. |
+
+Pour le dossier 001, le raisonneur retrouve la règle de franchise dans le texte de la police. Cette clause porte ici l’identifiant C-05. Une exonération ou une disposition concurrente exige une revue humaine. L’arbitre vérifie le résultat à partir des seules preuves conservées.
+
+Le coordinateur extrait les faits du formulaire, du devis et des images, puis associe les clauses à la police. Dans un store de version 2, `attachment_manifest` identifie les pièces, `stage_outcomes` décrit les échecs récupérables, et `fraud`, `consistency` et `contract_finding` conservent les résultats utilisés pour décider. Chaque preuve indique son origine. L'arbitre reçoit uniquement l'EvidenceStore validé. La commande `replay` permet de reproduire la décision à partir de ce fichier.
+
+Pour une collision, chaque écart vaut 0,5 point dans ce prototype. Un montant différent de celui du devis ou un devis antérieur au sinistre déclenche une revue humaine. Les deux écarts réunis portent le score à 1 et déclenchent une revue spécialisée au titre de C-04. La couverture reste indéterminée pendant l'examen. Un score de 0 indique qu'aucun de ces deux signaux n'a été observé. Pour une collision sans devis exploitable, le risque reste inconnu.
+
+Toute décision automatique exige une confiance d'au moins 0,8 pour chaque preuve et clause citée. Pour le refus du dossier 004, les éléments déterminants sont le type et les circonstances du sinistre, les garanties de la police et la clause C-02.
+
+### Devis texte, PDF natifs et documents scannés
+
+Le traitement des PDF et les tests associés utilisent localement Poppler (`pdfinfo`, `pdftotext`, `pdfimages`, `pdftoppm`) et Tesseract avec son modèle anglais. Sur macOS, exécuter `brew install poppler tesseract`. Sur Debian ou Ubuntu, installer `poppler-utils`, `tesseract-ocr` et `tesseract-ocr-eng`. Le traitement des dossiers texte et le rejeu des preuves restent disponibles indépendamment de ces outils.
+
+Le manifeste `attachment_manifest` conserve le type déclaré, le format détecté, le rôle et le résultat de classification de chaque pièce. Les devis encodés en UTF-8 ont le type de preuve `text`. Les PDF ont le type `pdf`. Les valeurs du devis citent leur ligne source ou leur page PDF (numérotation à partir de 1), leur méthode d’extraction et un extrait. L’extracteur accepte les totaux en euros et les dates ISO précédés de libellés français ou anglais pris en charge, tels que « Montant total TTC » et « Estimate date ». Il distingue les pages avec texte natif des pages qui nécessitent un rendu et une reconnaissance optique. Une même page contenant à la fois des champs de devis natifs et une image est soumise à une revue afin de vérifier les montants éventuellement présents dans l’image. La lecture des tableaux complexes et de l’écriture manuscrite reste hors du périmètre vérifié. Un PDF chiffré, une extraction incertaine, un total concurrent ou un outil nécessaire indisponible déclenchent une revue avec les preuves déjà collectées.
+
+## Vérifier les dommages illustrés
+
+Avec `--save-store`, les entrées dont le `source_type` vaut `image` indiquent la pièce, la vue reconnue et la présence ou l'absence d'un marquage de dommage. La comparaison porte sur les affirmations explicites du formulaire et la même vue du véhicule. Un désaccord entraîne une revue humaine et cite la pièce concernée. Le score de fraude utilise les deux signaux documentaires décrits ci-dessus.
+
+Le détecteur analyse les pixels des schémas SVG fournis et de leurs exports PNG. Il repère les roues ou les feux pour identifier la vue, puis cherche le marquage rouge dans la silhouette. Une image illisible ou une vue non reconnue produit une observation `unknown` dans l'EvidenceStore. Pour les photos JPEG, PNG et WebP, le modèle local propose des zones de dommage à inspecter. La commande `python -m vericlaim photo chemin/voiture.jpg` affiche les coordonnées normalisées dans l’image orientée, le score de chaque zone et l’empreinte du fichier. Une liste vide signifie que le dommage reste indéterminé. Le détecteur v2 est utilisé par défaut. Pour reproduire la version précédente, ajouter `--model v1` à la commande `photo`. Ces propositions servent à la revue humaine. [Évaluation sur VehiDE](evaluation/vehide/README.md)
+
+La commande suivante reproduit le traitement du même dossier avec le formulaire et le devis seuls. Le protocole compare les deux modes sur 16 dossiers synthétiques réservés à l'évaluation. [Protocole et résultats](evaluation/image_damage/README.md)
+
+```sh
+python -m vericlaim run CLM-SYN-001 --no-images
+python evaluation/image_damage/evaluate.py
+```
 
 ## Demarrage rapide
 
@@ -73,3 +134,40 @@ Une implementation locale est acceptable. Les services suivants sont facultatifs
 ## Licence des donnees
 
 Chaque equipe doit verifier la licence des jeux de donnees externes utilises et l'indiquer dans sa presentation. Le dossier `data/sample-claim` est synthetique et fourni uniquement pour la demonstration.
+
+## Démo de vérification directe d’une déclaration sur photo
+
+La commande suivante rejoue la réponse Gemini du pilote P02 à la déclaration « One of the rear lamp covers is broken. ». Les six dossiers de démonstration associent les déclarations du pilote à une police synthétique. Les clichés P01 et P02 doivent être présents dans `data/raw/vehide/validation/validation/`. Les réponses enregistrées permettent une démonstration hors ligne.
+
+```sh
+.venv/bin/python -m vericlaim run DEMO-C13 --dataset data/vlm-demo \
+  --photo-records data/vlm-demo/direct-responses.json --save-store /tmp/vericlaim-photo.json
+.venv/bin/python -m vericlaim replay /tmp/vericlaim-photo.json
+```
+
+Dans `photo_assessments`, chaque verdict possède une justification, la déclaration exacte du champ `incident.description`, sa référence JSON, l’identifiant de la preuve photo, le SHA-256 du fichier, le mode d’exécution et la version renvoyée par Gemini. La liste est distincte des observations visuelles réutilisables. Pour les collisions, l’auditeur vérifie les déclarations explicites sur l’état visible d’une pièce extérieure. Une contradiction portant sur un élément matériel entraîne une revue humaine si un réviseur a confirmé l’observation. Le score de fraude reste calculé à partir de ses signaux indépendants. Une vue insuffisante ou un résultat sans confirmation laisse le point à vérifier si la décision en dépend. Le jugement humain dans `grounding_review` identifie son auteur et sa source. Son empreinte lie la déclaration, la photo, la version du modèle, le verdict et sa raison. Le dossier cite séparément la photo et son évaluation. Le mode enregistré exige une correspondance exacte entre la déclaration et l’empreinte de la photo.
+
+Pour vérifier un nouveau dossier en ligne, définir `GEMINI_API_KEY` et utiliser `--verify-photos` à la place de `--photo-records ...`. Cette option envoie la description et chaque photo du dossier à Gemini, avec un appel par photo. Utiliser uniquement des pièces autorisées pour cet envoi. Si Gemini est indisponible ou renvoie une réponse invalide, le traitement conserve les preuves et poursuit les autres pièces. Chaque entrée de `photo_verification_failures` consigne l’état `extraction_failed`, le motif, le modèle demandé, la déclaration et la référence à la photo. La couverture passe en revue humaine. Les dossiers présentant déjà des signaux suffisants de fraude restent orientés vers la revue spécialisée.
+
+Pour reproduire cette panne hors ligne avec le cliché P02 installé localement, masquer la clé pour cette commande. Le fichier enregistré permet de rejouer le même résultat.
+
+```sh
+env -u GEMINI_API_KEY .venv/bin/python -m vericlaim run DEMO-C13 --dataset data/vlm-demo --verify-photos --save-store /tmp/vericlaim-photo-failure.json
+.venv/bin/python -m vericlaim replay /tmp/vericlaim-photo-failure.json
+```
+
+### Clauses et champ d’application du contrat
+
+La police peut fournir `contract_ref`, un chemin relatif au dossier, par exemple `"contract_ref": "wordings/motor-2029.md"`. À défaut de référence explicite, le moteur exige un seul document contractuel identifiable parmi les pièces et le répertoire `contracts/`. Le prototype lit des clauses Markdown telles que `## Clause MOTOR.14 - Collision damage`. Chaque clause conserve son identifiant d’origine, ses lignes source et l’empreinte SHA-256 du document. Les identifiants et le nom du fichier peuvent changer sans modifier l’interprétation.
+
+Pour chaque question de couverture, exclusion, preuve, revue fraude ou franchise, le moteur recherche les clauses candidates puis vérifie si la formulation et le titre permettent d’appliquer une règle prise en charge. Le vocabulaire d’interprétation automatique couvre un ensemble limité de règles automobiles en anglais. Un avenant contradictoire, une restriction non comprise ou une clause nécessaire absente bloque la décision automatique. La justification `contract_finding` et ses citations sont enregistrées puis recalculées au replay sans relire le contrat.
+
+### Vérification locale d’un remboursement antérieur
+
+L’option `run --authorized-payment-record /chemin/export.json` accepte une seule écriture transmise explicitement par un opérateur autorisé pour le dossier en cours. Le prototype suppose que l’opérateur a obtenu l’export auprès du registre approprié. Il ne consulte aucun système externe. Le fichier JSON comporte exactement les champs suivants.
+
+```json
+{"for_claim_id":"DOSSIER-12","prior_claim_id":"OLD-51","repair_ref":"JOB-82","vehicle_plate":"AB123","payment_id":"PAY-77","status":"settled","amount_eur":1850}
+```
+
+Une mention explicite en anglais dans le devis (par exemple « This repair was already reimbursed under claim OLD-51. ») demande une vérification humaine. Pour une revue spécialisée, il faut une écriture réglée correspondant à la référence antérieure, au montant du devis, à la ligne « Repair reference: JOB-82 » et à la plaque déclarée par le demandeur et l’atelier. Les statuts possibles sont `settled`, `pending` et `reversed`. Une absence de correspondance sur cette écriture laisse le remboursement signalé à vérifier. Le rejeu utilise exclusivement les preuves enregistrées.

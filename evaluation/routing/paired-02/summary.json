@@ -1,0 +1,68 @@
+{
+  "A": {
+    "routes": {
+      "K47": "automatic",
+      "M83": "automatic",
+      "J29": "fraud_review",
+      "R65": "automatic"
+    },
+    "correct": 2,
+    "denominator": 4,
+    "wall_seconds": [
+      0.2558406670577824,
+      0.209104459034279,
+      0.1738734170794487,
+      0.17466766689904034
+    ],
+    "false_fraud_referrals": [],
+    "missed_fraud_referrals": [],
+    "no_decision": [],
+    "risky_automatic": [
+      "K47",
+      "R65"
+    ]
+  },
+  "B": {
+    "routes": {
+      "K47": "automatic",
+      "M83": "automatic",
+      "J29": "fraud_review",
+      "R65": "automatic"
+    },
+    "correct": 2,
+    "denominator": 4,
+    "wall_seconds": [
+      0.20326545811258256,
+      0.1809486250858754,
+      0.17857037484645844,
+      0.17605287511833012
+    ],
+    "false_fraud_referrals": [],
+    "missed_fraud_referrals": [],
+    "no_decision": [],
+    "risky_automatic": [
+      "K47",
+      "R65"
+    ]
+  },
+  "C": {
+    "routes": {
+      "K47": "human_review",
+      "M83": "automatic",
+      "J29": "fraud_review",
+      "R65": "human_review"
+    },
+    "correct": 4,
+    "denominator": 4,
+    "wall_seconds": [
+      34.900700374972075,
+      5.590457499958575,
+      11.517543917056173,
+      9.140067333122715
+    ],
+    "false_fraud_referrals": [],
+    "missed_fraud_referrals": [],
+    "no_decision": [],
+    "risky_automatic": []
+  }
+}

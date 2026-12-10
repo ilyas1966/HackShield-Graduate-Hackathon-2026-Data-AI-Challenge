@@ -1,0 +1,93 @@
+{
+  "model": "gemini-3.6-flash",
+  "photos": {
+    "P01": [
+      {
+        "arm": "A",
+        "pairs": 3,
+        "correct": 3,
+        "grounded": 3,
+        "correct_and_grounded": 3,
+        "false_contradictions": 0,
+        "false_contradictions_insufficient": 0,
+        "calls": 3,
+        "median_verification_seconds": 2.7623867080546916,
+        "median_cold_seconds": 2.7623867080546916,
+        "amortized_seconds_per_pair": 2.8691142776515335,
+        "estimated_usd": 0.0
+      },
+      {
+        "arm": "B",
+        "pairs": 3,
+        "correct": 1,
+        "grounded": 1,
+        "correct_and_grounded": 1,
+        "false_contradictions": 1,
+        "false_contradictions_insufficient": 0,
+        "calls": 4,
+        "median_verification_seconds": 3.5605202089063823,
+        "median_cold_seconds": 9.497263251105323,
+        "amortized_seconds_per_pair": 5.721106708981097,
+        "estimated_usd": 0.0
+      },
+      {
+        "arm": "text",
+        "pairs": 3,
+        "correct": 2,
+        "grounded": 0,
+        "correct_and_grounded": 0,
+        "false_contradictions": 0,
+        "false_contradictions_insufficient": 0,
+        "calls": 3,
+        "median_verification_seconds": 2.6656121669802815,
+        "median_cold_seconds": 2.6656121669802815,
+        "amortized_seconds_per_pair": 3.0373614029958844,
+        "estimated_usd": 0.0
+      }
+    ],
+    "P02": [
+      {
+        "arm": "A",
+        "pairs": 3,
+        "correct": 3,
+        "grounded": 3,
+        "correct_and_grounded": 3,
+        "false_contradictions": 0,
+        "false_contradictions_insufficient": 0,
+        "calls": 3,
+        "median_verification_seconds": 5.04855995811522,
+        "median_cold_seconds": 5.04855995811522,
+        "amortized_seconds_per_pair": 4.620374652634685,
+        "estimated_usd": 0.0
+      },
+      {
+        "arm": "B",
+        "pairs": 3,
+        "correct": 3,
+        "grounded": 1,
+        "correct_and_grounded": 1,
+        "false_contradictions": 0,
+        "false_contradictions_insufficient": 0,
+        "calls": 4,
+        "median_verification_seconds": 2.702571916161105,
+        "median_cold_seconds": 10.908697832142934,
+        "amortized_seconds_per_pair": 5.465860999732588,
+        "estimated_usd": 0.0
+      },
+      {
+        "arm": "text",
+        "pairs": 3,
+        "correct": 1,
+        "grounded": 1,
+        "correct_and_grounded": 1,
+        "false_contradictions": 0,
+        "false_contradictions_insufficient": 0,
+        "calls": 3,
+        "median_verification_seconds": 4.18497212510556,
+        "median_cold_seconds": 4.18497212510556,
+        "amortized_seconds_per_pair": 4.972761416730161,
+        "estimated_usd": 0.0
+      }
+    ]
+  }
+}

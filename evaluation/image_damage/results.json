@@ -1,0 +1,120 @@
+{
+  "corpus_sha256": "299202a5465f3bb61948a51016e6e6164ed292c84f22ca1e36c51f0b7daaa712",
+  "claims": 16,
+  "baseline": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 5,
+    "tn": 8,
+    "precision": 1.0,
+    "recall": 0.375,
+    "f1": 0.5454545454545454
+  },
+  "with_images": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "tn": 8,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "per_claim": [
+    {
+      "claim_id": "HX-71",
+      "inconsistent": true,
+      "baseline": false,
+      "with_images": true
+    },
+    {
+      "claim_id": "HX-28",
+      "inconsistent": false,
+      "baseline": false,
+      "with_images": false
+    },
+    {
+      "claim_id": "HX-34",
+      "inconsistent": true,
+      "baseline": false,
+      "with_images": true
+    },
+    {
+      "claim_id": "HX-90",
+      "inconsistent": false,
+      "baseline": false,
+      "with_images": false
+    },
+    {
+      "claim_id": "HX-68",
+      "inconsistent": true,
+      "baseline": false,
+      "with_images": true
+    },
+    {
+      "claim_id": "HX-15",
+      "inconsistent": false,
+      "baseline": false,
+      "with_images": false
+    },
+    {
+      "claim_id": "HX-83",
+      "inconsistent": true,
+      "baseline": false,
+      "with_images": true
+    },
+    {
+      "claim_id": "HX-46",
+      "inconsistent": false,
+      "baseline": false,
+      "with_images": false
+    },
+    {
+      "claim_id": "HX-52",
+      "inconsistent": true,
+      "baseline": false,
+      "with_images": true
+    },
+    {
+      "claim_id": "HX-39",
+      "inconsistent": false,
+      "baseline": false,
+      "with_images": false
+    },
+    {
+      "claim_id": "HX-60",
+      "inconsistent": true,
+      "baseline": true,
+      "with_images": true
+    },
+    {
+      "claim_id": "HX-27",
+      "inconsistent": true,
+      "baseline": true,
+      "with_images": true
+    },
+    {
+      "claim_id": "HX-98",
+      "inconsistent": true,
+      "baseline": true,
+      "with_images": true
+    },
+    {
+      "claim_id": "HX-17",
+      "inconsistent": false,
+      "baseline": false,
+      "with_images": false
+    },
+    {
+      "claim_id": "HX-43",
+      "inconsistent": false,
+      "baseline": false,
+      "with_images": false
+    },
+    {
+      "claim_id": "HX-26",
+      "inconsistent": false,
+      "baseline": false,
+      "with_images": false
+    }
+  ]
+}

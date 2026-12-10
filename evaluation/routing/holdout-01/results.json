@@ -1,0 +1,284 @@
+{
+  "ROUTE-X-A01": {
+    "claim_id": "ROUTE-X-A01",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "eligible_amount_eur": 1255,
+    "confidence": 1.0,
+    "explanation": "The reported collision falls within the policy period and the declared amount matches the repair estimate of EUR 1435.00. The policy deductible is EUR 180.00, leaving EUR 1255.00 eligible."
+  },
+  "ROUTE-X-A02": {
+    "claim_id": "ROUTE-X-A02",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "eligible_amount_eur": 545,
+    "confidence": 1.0,
+    "explanation": "The reported collision falls within the policy period and the declared amount matches the repair estimate of EUR 725.00. The policy deductible is EUR 180.00, leaving EUR 545.00 eligible."
+  },
+  "ROUTE-X-A03": {
+    "claim_id": "ROUTE-X-A03",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "eligible_amount_eur": 2498,
+    "confidence": 1.0,
+    "explanation": "The reported collision falls within the policy period and the declared amount matches the repair estimate of EUR 2678.00. The policy deductible is EUR 180.00, leaving EUR 2498.00 eligible."
+  },
+  "ROUTE-X-A04": {
+    "claim_id": "ROUTE-X-A04",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-policy-terms",
+      "C-02"
+    ],
+    "decision": "not_covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "confidence": 1.0,
+    "explanation": "The form reports mechanical failure without a collision. Clause C-02 excludes this event from collision coverage and the policy lists no applicable breakdown benefit."
+  },
+  "ROUTE-X-H01": {
+    "claim_id": "ROUTE-X-H01",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-estimate-status",
+      "C-03"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "unknown",
+    "confidence": 0.0,
+    "explanation": "No usable repair estimate could be identified in the claim's attachment list. A reviewer must assess coverage."
+  },
+  "ROUTE-X-H02": {
+    "claim_id": "ROUTE-X-H02",
+    "fraud_score": 0.5,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "flagged",
+    "confidence": 0.0,
+    "explanation": "The declared amount differs from the repair estimate. A reviewer must assess coverage."
+  },
+  "ROUTE-X-H03": {
+    "claim_id": "ROUTE-X-H03",
+    "fraud_score": 0.5,
+    "fraud_signals": [
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "flagged",
+    "confidence": 0.0,
+    "explanation": "The repair estimate predates the declared incident. A reviewer must assess coverage."
+  },
+  "ROUTE-X-H04": {
+    "claim_id": "ROUTE-X-H04",
+    "fraud_score": 1.0,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-04"
+    ],
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "needs_human_review": true,
+    "fraud_risk": "high",
+    "confidence": 0.0,
+    "explanation": "The form declares EUR 1760 for an incident on 2028-03-12. The repair estimate totals EUR 1580 and predates the incident (2028-03-11). A fraud reviewer must investigate both discrepancies before coverage can be determined."
+  },
+  "ROUTE-X-H05": {
+    "claim_id": "ROUTE-X-H05",
+    "fraud_score": 1.0,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-04"
+    ],
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "needs_human_review": true,
+    "fraud_risk": "high",
+    "confidence": 0.0,
+    "explanation": "The form declares EUR 3190 for an incident on 2028-03-12. The repair estimate totals EUR 2450 and predates the incident (2028-03-06). A fraud reviewer must investigate both discrepancies before coverage can be determined."
+  },
+  "ROUTE-X-F01": {
+    "claim_id": "ROUTE-X-F01",
+    "fraud_score": 1.0,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-04"
+    ],
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "needs_human_review": true,
+    "fraud_risk": "high",
+    "confidence": 0.0,
+    "explanation": "The form declares EUR 6840 for an incident on 2028-04-10. The repair estimate totals EUR 2640 and predates the incident (2028-04-02). A fraud reviewer must investigate both discrepancies before coverage can be determined."
+  },
+  "ROUTE-X-F02": {
+    "claim_id": "ROUTE-X-F02",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "eligible_amount_eur": 4520,
+    "confidence": 1.0,
+    "explanation": "The reported collision falls within the policy period and the declared amount matches the repair estimate of EUR 4700.00. The policy deductible is EUR 180.00, leaving EUR 4520.00 eligible."
+  },
+  "ROUTE-X-F03": {
+    "claim_id": "ROUTE-X-F03",
+    "fraud_score": 0.5,
+    "fraud_signals": [
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "flagged",
+    "confidence": 0.0,
+    "explanation": "The repair estimate predates the declared incident. A reviewer must assess coverage."
+  },
+  "ROUTE-X-F04": {
+    "claim_id": "ROUTE-X-F04",
+    "fraud_score": 0.5,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "flagged",
+    "confidence": 0.0,
+    "explanation": "The declared amount differs from the repair estimate. A reviewer must assess coverage."
+  },
+  "ROUTE-X-F05": {
+    "claim_id": "ROUTE-X-F05",
+    "fraud_score": 1.0,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-04"
+    ],
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "needs_human_review": true,
+    "fraud_risk": "high",
+    "confidence": 0.0,
+    "explanation": "The form declares EUR 2360 for an incident on 2028-04-14. The repair estimate totals EUR 920 and predates the incident (2028-04-05). A fraud reviewer must investigate both discrepancies before coverage can be determined."
+  }
+}

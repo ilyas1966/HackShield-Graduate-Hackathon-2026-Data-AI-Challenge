@@ -1,0 +1,22 @@
+{
+  "contracts/evidence-store.schema.json": "9fe94eb23b8c3c2f3493750db39c1e99efc677dbf01d9bd91569208c18ce7bca",
+  "evaluation/routing/holdout-01/dossiers.json": "15ded11a2f45d382ce7395269faf85169dc30e786b7b00da8176fa057e30d629",
+  "evaluation/routing/holdout-01/expected.json": "407a17ca1bb5f26988644a6207ec7bb8316856ea53b18e010562ab6eb7bbac07",
+  "evaluation/routing/holdout-01/policy.md": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed",
+  "evaluation/routing/holdout-01/protocol.md": "a5da8341569816320cd2781c97319d972ea2bd18860026bb34fef3b16309bf7f",
+  "vericlaim/__init__.py": "482c41017e94fb7018e102ed8e1e2fbbb8e0a36a5591953f3ea9a01f7de82061",
+  "vericlaim/__main__.py": "b621591e76bc6749ef98bff2a0f9aaefb1dad684f0ab7e171146a30a296dfcf2",
+  "vericlaim/auditing.py": "8f50757e4c2d88caf92faf920ff6cf89da45345a44048835cb2fd471835a9631",
+  "vericlaim/contracts.py": "dcb5a35be0c50d15bc7a26944e7973770458b85e01c1b7717077345eedb33ce1",
+  "vericlaim/decision.py": "15342e8e51f5ec24f07629f892174db173cb564b1b217ad5b640f5a83b163b43",
+  "vericlaim/direct_photo.py": "e2c24f76989ae9a98db092fcf212b5dfe22eff78051c3544cb91645780911a05",
+  "vericlaim/documents.py": "175e202e6b33512086ac7b95dd70f037cdb547e277432499675a09f695e0b334",
+  "vericlaim/errors.py": "71e8192cfab9c2e08df3c0b4dfb2ab55b9b6179c2939e657f845f51fa126aa67",
+  "vericlaim/extract.py": "02ddca4c21910979b3f8a8695cec504e68be83cd47cf81e7f94dbce4ca7d5126",
+  "vericlaim/fraud.py": "2aa282dac4cf59a73e3159059478714816cd7937e708c7fac172ef7f519a31ce",
+  "vericlaim/images.py": "2475161395df5f8a5dcb98d6b40b5d275580c8d014072fbc9cc741bd6e94e075",
+  "vericlaim/photo_model.py": "5e278eb586ac399bafd31e4d59d7f8bb2d8dd02653408cb13dc663cb907ac124",
+  "vericlaim/photo_v2.py": "b2d0ea4493d61cb32f3f33b408431990237024590614633f7d7e0d361fcc3e26",
+  "vericlaim/validation.py": "76cd10b9f11f2d63f18fc08b6e511846d0be9d147bd6bbbdba39c00c1dbbf366",
+  "vericlaim/visual_consistency.py": "8612ca117134902078a19a36631f002a9e687a12c26dcda020cc53e4bd9e8888"
+}

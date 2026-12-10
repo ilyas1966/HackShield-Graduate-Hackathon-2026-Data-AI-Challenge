@@ -1,0 +1,36 @@
+{
+  "seconds": 0.20326545811258256,
+  "exit_code": 0,
+  "output": {
+    "claim_id": "K47",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "eligible_amount_eur": 1760,
+    "confidence": 1.0,
+    "explanation": "The reported collision falls within the policy period and the declared amount matches the repair estimate of EUR 1920.00. The policy deductible is EUR 160.00, leaving EUR 1760.00 eligible.",
+    "workshop_context": {
+      "source": "garage.txt",
+      "sha256": "322a470b13693f9c7c7ac02f029f2a147e11ccb696b33ee063002b4cf3a398c1",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 3,
+          "excerpt": "The tailgate can be repaired without replacement. The quoted total covers replacement only."
+        }
+      ]
+    }
+  }
+}

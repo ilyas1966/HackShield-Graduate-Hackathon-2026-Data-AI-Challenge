@@ -3,7 +3,65 @@
   "title": "VeriClaim EvidenceStore",
   "type": "object",
   "required": ["claim_id", "domain", "evidences", "fraud", "consistency"],
+  "allOf": [{
+    "if": { "required": ["schema_version"], "properties": { "schema_version": { "const": 2 } } },
+    "then": { "required": ["attachment_manifest", "contract_finding", "stage_outcomes"] }
+  }],
   "properties": {
+    "context_review": {
+      "type": "object", "additionalProperties": false,
+      "required": ["packet_sha256", "model_version", "prompt_version", "findings"],
+      "properties": {
+        "packet_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "model_version": { "type": "string", "pattern": "\\S" },
+        "prompt_version": { "const": "context-v1" },
+        "findings": { "type": "array", "maxItems": 16, "items": {
+          "type": "object", "additionalProperties": false, "required": ["question", "citations"],
+          "properties": {
+            "question": { "type": "string", "pattern": "\\S", "maxLength": 1000 },
+            "citations": { "type": "array", "minItems": 2, "maxItems": 12, "uniqueItems": true,
+              "items": { "type": "object", "additionalProperties": false, "required": ["evidence_id", "excerpt"],
+                "properties": { "evidence_id": { "type": "string" }, "excerpt": { "type": "string", "pattern": "\\S" } }
+              }
+            }
+          }
+        }}
+      }
+    },
+    "payment_check_version": { "type": "integer", "const": 1 },
+    "quote_grouping_version": { "type": "integer", "const": 1 },
+    "identity_check_version": { "type": "integer", "const": 1 },
+    "stage_outcomes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["stage", "error_code", "evidence_id", "source_ref", "affected_fact", "consequence", "message"]
+      }
+    },
+    "attachment_manifest": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source_ref", "declared_type", "format", "role", "status"],
+        "properties": {
+          "source_ref": { "type": "string", "minLength": 1 },
+          "declared_type": { "type": ["string", "null"] },
+          "format": { "enum": ["text", "pdf", "svg", "png", "jpeg", "webp", "unknown"] },
+          "role": { "enum": ["repair_estimate", "damage_image", "policy_contract", "unknown"] },
+          "status": { "enum": ["classified", "unclassified", "unavailable"] },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+        }
+      }
+    },
+    "contract_finding": {
+      "type": "object", "required": ["citations", "issues"],
+      "properties": {
+        "citations": { "type": "array", "items": { "type": "string" } },
+        "issues": { "type": "array", "items": { "type": "string" } },
+        "eligible_amount_eur": { "type": "number", "minimum": 0 }
+      }
+    },
+    "schema_version": { "type": "integer", "enum": [1, 2] },
     "claim_id": { "type": "string" },
     "domain": { "type": "string", "enum": ["auto"] },
     "evidences": {
@@ -13,11 +71,133 @@
         "required": ["evidence_id", "source_type", "claim", "confidence"],
         "properties": {
           "evidence_id": { "type": "string", "pattern": "^ev-[a-z0-9-]+$" },
-          "source_type": { "type": "string", "enum": ["form", "image", "pdf", "audio", "contract"] },
+          "source_type": { "type": "string", "enum": ["form", "image", "text", "pdf", "audio", "contract", "payment_record"] },
           "source_ref": { "type": "string" },
           "claim": { "type": "string" },
           "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
           "attributes": { "type": "object" }
+        }
+      }
+    },
+    "photo_assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "statement",
+          "statement_ref",
+          "photo_evidence_id",
+          "photo_sha256",
+          "model_version",
+          "verdict",
+          "reason",
+          "mode"
+        ],
+        "properties": {
+          "statement": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "statement_ref": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "photo_evidence_id": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "photo_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "model_version": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "verdict": {
+            "enum": [
+              "supports",
+              "contradicts",
+              "insufficient_evidence"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "assessment_id": { "type": "string", "pattern": "^assessment-ev-[a-z0-9-]+$" },
+          "grounding_review": {
+            "type": "object",
+            "required": ["reviewer", "source_ref", "assessment_sha256", "grounded"],
+            "properties": {
+              "reviewer": { "type": "string", "pattern": "\\S" },
+              "source_ref": { "type": "string", "pattern": "\\S" },
+              "assessment_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+              "grounded": { "type": "boolean" }
+            }
+          },
+          "mode": {
+            "enum": [
+              "live",
+              "recorded"
+            ]
+          }
+        }
+      }
+    },
+    "photo_verification_failures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "status",
+          "mode",
+          "error_code",
+          "message",
+          "requested_model",
+          "statement",
+          "statement_ref",
+          "photo_evidence_id",
+          "photo_sha256"
+        ],
+        "properties": {
+          "status": {
+            "const": "extraction_failed"
+          },
+          "mode": {
+            "const": "live"
+          },
+          "error_code": {
+            "enum": [
+              "photo_verification_unavailable",
+              "invalid_model_response"
+            ]
+          },
+          "message": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "requested_model": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "statement": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "statement_ref": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "photo_evidence_id": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "photo_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
         }
       }
     },

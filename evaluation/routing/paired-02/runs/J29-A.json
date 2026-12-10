@@ -1,0 +1,26 @@
+{
+  "seconds": 0.1738734170794487,
+  "exit_code": 0,
+  "output": {
+    "claim_id": "J29",
+    "fraud_score": 1.0,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-04"
+    ],
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "needs_human_review": true,
+    "fraud_risk": "high",
+    "confidence": 0.0,
+    "explanation": "The form declares EUR 3880 for an incident on 2026-09-12. The repair estimate totals EUR 1410 and predates the incident (2026-09-02). A fraud reviewer must investigate both discrepancies before coverage can be determined."
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "P01",
+    "name": "07122020_085019image622214.jpg",
+    "sha256": "0eaa55a16b01cd54aaf84220786d93049d8e3698ef16400ecd29fc83848af9e6",
+    "split": "evaluation"
+  },
+  {
+    "id": "P02",
+    "name": "01102020_094657image929398.jpg",
+    "sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+    "split": "evaluation"
+  },
+  {
+    "id": "P03",
+    "name": "05102020_142501image267306.jpg",
+    "sha256": "efe05b735c0f6a2e655f58ecc39af069cee211c4728b3296e6fabbf7603db83a",
+    "split": "evaluation"
+  },
+  {
+    "id": "P04",
+    "name": "13012020_143452image483291.jpg",
+    "sha256": "50da88886eeb17e2d8c2847c69848a91fc2c2a2e13d3cc7f693ba6f5749a85d9",
+    "split": "evaluation"
+  },
+  {
+    "id": "P05",
+    "name": "16012020_170539image450807.jpg",
+    "sha256": "c21f2f1df0cba97febb81d785ecb634bd47901d55654a3395cf6c161366e8ea8",
+    "split": "evaluation"
+  },
+  {
+    "id": "P06",
+    "name": "28122020_085729image359772.jpg",
+    "sha256": "35313c018b3dfa46c1373c7331732c3ccd3e9209e0f4f1e287dc09f264f472b5",
+    "split": "evaluation"
+  },
+  {
+    "id": "P07",
+    "name": "19012020_104145image465502.jpg",
+    "sha256": "a454aabe2b54a9fea851b5b8660b45e1ee98ff13913e10f01570c560bf98581f",
+    "split": "evaluation"
+  },
+  {
+    "id": "P08",
+    "name": "09012020_140652image857146.jpg",
+    "sha256": "ed2329533c4082a50ecf2ad8f69e3f66a29de0707767f1ed4e41813d8f939a1e",
+    "split": "evaluation"
+  },
+  {
+    "id": "P09",
+    "name": "06012020_092843image330226.jpg",
+    "sha256": "abe9ae0376b9cf7535e1a9c44c9bd039e834f661ca62d55a5a00fe59e2d87872",
+    "split": "development"
+  },
+  {
+    "id": "P10",
+    "name": "13102020_100524image423209.jpg",
+    "sha256": "a08975c07bbfd789f41a6134857b6974bba8c14d88e9a69d3095def37c6d4120",
+    "split": "evaluation"
+  },
+  {
+    "id": "P11",
+    "name": "z1684097690369_44848a416bea295616ef5cc9eb32885b.jpg",
+    "sha256": "21c27377211d4aa0e15bdbf8b9fc613cbacb67310d5883dba783c3c79319739c",
+    "split": "development"
+  },
+  {
+    "id": "P12",
+    "name": "03012020_091845image33065.jpg",
+    "sha256": "a8f0076ef19895ef8551a2a0425f234e0b72318a48c09b20b77b59a0fa22f950",
+    "split": "evaluation"
+  },
+  {
+    "id": "P13",
+    "name": "z2115445841093_c8b2a68edd3f7459194a20918fbc975d.jpg",
+    "sha256": "5357c7d03d4b51ea90fbf5f3be4b7e8feb1776daad782d161d8e07e6cf119b7e",
+    "split": "evaluation"
+  },
+  {
+    "id": "P14",
+    "name": "02102020_092231image22884.jpg",
+    "sha256": "0ac2ece1b3973b6867ac1dd840090e314047936a52b2032fe8f0dcaa31b2c37e",
+    "split": "evaluation"
+  },
+  {
+    "id": "P15",
+    "name": "14092020_083552image257983.jpg",
+    "sha256": "a36f8d0b69269a203bcf22dcd73bb32b85c6ff05ceae9b0b8c56d9b30737c25b",
+    "split": "development"
+  },
+  {
+    "id": "P16",
+    "name": "03012020_084435image593720.jpg",
+    "sha256": "c2f1ca87dfd458c323407bd5de74c9a2960ff2c90590c5d95dc62c85c8d8d396",
+    "split": "development"
+  }
+]

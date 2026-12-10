@@ -1,0 +1,18 @@
+[
+  {"id":"HX-71","description":"After a parking collision, the front bumper has visible damage.","views":[["front",false]],"total":1275},
+  {"id":"HX-28","description":"The front bumper was damaged when the vehicle hit a gate.","views":[["front",true]],"total":2300},
+  {"id":"HX-34","description":"The impact left a dent in the rear bumper.","views":[["rear",false]],"total":910},
+  {"id":"HX-90","description":"There is no visible damage to the rear bumper after the collision.","views":[["rear",false]],"total":1100},
+  {"id":"HX-68","description":"The left door was undamaged after the parking collision.","views":[["side",true]],"total":1640},
+  {"id":"HX-15","description":"The collision caused visible damage to the left door.","views":[["side",true]],"total":1725},
+  {"id":"HX-83","description":"The front bumper is intact after the parking incident.","views":[["front",true]],"total":820},
+  {"id":"HX-46","description":"The rear bumper was damaged in a collision.","views":[["front",false]],"total":1800},
+  {"id":"HX-52","description":"After the collision, the left door has visible damage.","views":[["side",false],["front",false]],"total":1430},
+  {"id":"HX-39","description":"The collision took place while backing into a loading bay.","views":[["rear",true]],"total":1990},
+  {"id":"HX-60","description":"The rear bumper is visibly dented after contact with a barrier.","views":[["rear",true]],"total":2210,"declare":3610},
+  {"id":"HX-27","description":"The side door was damaged in the collision.","views":[["side",true]],"total":3100,"estimate_days":-4},
+  {"id":"HX-98","description":"The rear bumper is undamaged after the collision.","views":[["rear",true]],"total":2220,"declare":4110},
+  {"id":"HX-17","description":"The collision damaged the front bumper.","views":[],"total":960},
+  {"id":"HX-43","description":"The front bumper has visible damage following the collision.","views":[["unreadable",false]],"total":1380},
+  {"id":"HX-26","description":"The collision caused damage to the rear bumper.","views":[["front",false],["rear",true]],"total":2650}
+]

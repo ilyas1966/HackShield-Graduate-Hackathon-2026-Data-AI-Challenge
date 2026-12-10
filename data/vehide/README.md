@@ -17,14 +17,14 @@ Les equipes doivent verifier la licence et citer la source dans leur presentatio
 
 1. Ouvrir la page du dataset.
 2. Cliquer sur `Download`.
-3. Extraire l'archive dans ce dossier `data/vehide/`.
+3. Extraire l'archive dans ce dossier `data/raw/vehide/`.
 
 ### Option B : Kaggle CLI
 
 Apres avoir configure l'acces Kaggle localement :
 
 ```powershell
-kaggle datasets download -d hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection -p data/vehide --unzip
+kaggle datasets download -d hendrichscullen/vehide-dataset-automatic-vehicle-damage-detection -p data/raw/vehide --unzip
 ```
 
 La configuration Kaggle et les jetons restent locaux et ne doivent jamais etre ajoutes au depot.
@@ -36,8 +36,9 @@ La page du dataset fournit notamment un dossier d'images et des fichiers d'annot
 Exemple de configuration :
 
 ```text
-data/vehide/
-  image/
+data/raw/vehide/
+  image/image/
+  validation/validation/
   0Train_via_annos.json
   0Val_via_annos.json
 ```

@@ -1,0 +1,8 @@
+{
+  "seconds": 0.5521835000254214,
+  "exit_code": 1,
+  "output": {
+    "error": "context_unavailable",
+    "message": "Gemini HTTP 429 after 0.31s."
+  }
+}

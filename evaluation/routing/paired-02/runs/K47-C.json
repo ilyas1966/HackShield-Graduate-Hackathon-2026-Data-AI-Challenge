@@ -1,0 +1,55 @@
+{
+  "seconds": 34.900700374972075,
+  "exit_code": 0,
+  "output": {
+    "claim_id": "K47",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "low",
+    "confidence": 0.0,
+    "explanation": "Coverage requires contextual review. Reviewer questions: Does the tailgate require full replacement as claimed, or can it be repaired without replacement as indicated in the workshop estimate?",
+    "context_review": {
+      "model_version": "gemini-3.6-flash",
+      "prompt_version": "context-v1",
+      "packet_sha256": "4b9739e89d122e0d45139c9a7fd82d4759e73c29d20621e49f40efd6662cbedf",
+      "findings": [
+        {
+          "question": "Does the tailgate require full replacement as claimed, or can it be repaired without replacement as indicated in the workshop estimate?",
+          "citations": [
+            {
+              "evidence_id": "ev-form-incident",
+              "excerpt": "A reversing truck bent the tailgate. I am claiming its replacement."
+            },
+            {
+              "evidence_id": "ev-repair-estimate",
+              "excerpt": "The tailgate can be repaired without replacement. The quoted total covers replacement only."
+            }
+          ]
+        }
+      ]
+    },
+    "workshop_context": {
+      "source": "garage.txt",
+      "sha256": "322a470b13693f9c7c7ac02f029f2a147e11ccb696b33ee063002b4cf3a398c1",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 3,
+          "excerpt": "The tailgate can be repaired without replacement. The quoted total covers replacement only."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "statement": "The front windscreen is chipped.",
+    "photo_sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+    "model_version": "gemini-3.6-flash",
+    "verdict": "insufficient_evidence",
+    "reason": "The front windscreen is not visible in the provided image of the vehicle's rear.",
+    "grounding_review": {
+      "reviewer": "Ilyass",
+      "source_ref": "blind visual grounding review P02, item 2",
+      "grounded": true,
+      "assessment_sha256": "9f339c6ec702c6cb0940e4b6aef60a8c0faa8b0d6ae5aa0448a49d60e73557c0"
+    }
+  },
+  {
+    "statement": "There is a small opening in the dark trim beside the tyre, below the arrow.",
+    "photo_sha256": "0eaa55a16b01cd54aaf84220786d93049d8e3698ef16400ecd29fc83848af9e6",
+    "model_version": "gemini-3.6-flash",
+    "verdict": "supports",
+    "reason": "A small opening is visible on the dark trim beside the tyre, directly below the arrow marking.",
+    "grounding_review": {
+      "reviewer": "Ilyass",
+      "source_ref": "blind visual grounding review P01, item 2",
+      "grounded": true,
+      "assessment_sha256": "de4631d7580b8c4852d29cb7175068af14260aa355f1b6503b5bc56003157ff7"
+    }
+  },
+  {
+    "statement": "One of the rear lamp covers is broken.",
+    "photo_sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+    "model_version": "gemini-3.6-flash",
+    "verdict": "supports",
+    "reason": "The left rear tail light lens cover is cracked.",
+    "grounding_review": {
+      "reviewer": "Ilyass",
+      "source_ref": "blind visual grounding review P02, item 1",
+      "grounded": true,
+      "assessment_sha256": "1ccca63fee11b136aa62886a0088800f35914c12ec19894e7dd3c63cf8d6f152"
+    }
+  },
+  {
+    "statement": "The dark trim is continuous at the spot indicated by the arrow.",
+    "photo_sha256": "0eaa55a16b01cd54aaf84220786d93049d8e3698ef16400ecd29fc83848af9e6",
+    "model_version": "gemini-3.6-flash",
+    "verdict": "contradicts",
+    "reason": "There is a visible hole in the surface at the spot indicated by the arrow.",
+    "grounding_review": {
+      "reviewer": "Ilyass",
+      "source_ref": "blind visual grounding review P01, item 1",
+      "grounded": true,
+      "assessment_sha256": "c11f1844cc538c8c147a362147d751b5872346ed86a0a21c53a59361c94c88c4"
+    }
+  },
+  {
+    "statement": "Both rear lamp covers are complete and intact.",
+    "photo_sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+    "model_version": "gemini-3.6-flash",
+    "verdict": "contradicts",
+    "reason": "The left rear light lens cover is cracked.",
+    "grounding_review": {
+      "reviewer": "Ilyass",
+      "source_ref": "blind visual grounding review P02, item 8",
+      "grounded": true,
+      "assessment_sha256": "818f4540c92884c37b656452b5ae5f354f499fe2f41b4cd952a3b3452b1a5a1e"
+    }
+  },
+  {
+    "statement": "The rear window is cracked.",
+    "photo_sha256": "0eaa55a16b01cd54aaf84220786d93049d8e3698ef16400ecd29fc83848af9e6",
+    "model_version": "gemini-3.6-flash",
+    "verdict": "insufficient_evidence",
+    "reason": "The rear window is not visible in the image.",
+    "grounding_review": {
+      "reviewer": "Ilyass",
+      "source_ref": "blind visual grounding review P01, item 8",
+      "grounded": true,
+      "assessment_sha256": "6bd2081e9489a3373e49a1dd8d222ab236ffd8d99a0dfabbb9e577281d5a9c47"
+    }
+  }
+]

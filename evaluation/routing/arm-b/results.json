@@ -1,0 +1,509 @@
+{
+  "ROUTE-X-A01": {
+    "claim_id": "ROUTE-X-A01",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "eligible_amount_eur": 1255,
+    "confidence": 1.0,
+    "explanation": "The reported collision falls within the policy period and the declared amount matches the repair estimate of EUR 1435.00. The policy deductible is EUR 180.00, leaving EUR 1255.00 eligible.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "0cc2988d113dcc606d3add013f79ae19e3f77181468138c0af20b58bb1979531",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        }
+      ]
+    }
+  },
+  "ROUTE-X-A02": {
+    "claim_id": "ROUTE-X-A02",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "eligible_amount_eur": 545,
+    "confidence": 1.0,
+    "explanation": "The reported collision falls within the policy period and the declared amount matches the repair estimate of EUR 725.00. The policy deductible is EUR 180.00, leaving EUR 545.00 eligible.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "5f9e29961bb14618447cbc804c6a3a3c8f04b341f13ff4363efb9171503983aa",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        }
+      ]
+    }
+  },
+  "ROUTE-X-A03": {
+    "claim_id": "ROUTE-X-A03",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "eligible_amount_eur": 2498,
+    "confidence": 1.0,
+    "explanation": "The reported collision falls within the policy period and the declared amount matches the repair estimate of EUR 2678.00. The policy deductible is EUR 180.00, leaving EUR 2498.00 eligible.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "93b95ec24f2be2dace3b79a088ae2a82888c94d102d530ecb4aa12b28281a050",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        }
+      ]
+    }
+  },
+  "ROUTE-X-A04": {
+    "claim_id": "ROUTE-X-A04",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-policy-terms",
+      "C-02"
+    ],
+    "decision": "not_covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "confidence": 1.0,
+    "explanation": "The form reports mechanical failure without a collision. Clause C-02 excludes this event from collision coverage and the policy lists no applicable breakdown benefit.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "622ef494f0e852352b226467db8d8530cc1a6ee93dffe4b57235221ff7410d7f",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        }
+      ]
+    }
+  },
+  "ROUTE-X-H01": {
+    "claim_id": "ROUTE-X-H01",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-estimate-status",
+      "C-03"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "unknown",
+    "confidence": 0.0,
+    "explanation": "No usable repair estimate could be identified in the claim's attachment list. A reviewer must assess coverage."
+  },
+  "ROUTE-X-H02": {
+    "claim_id": "ROUTE-X-H02",
+    "fraud_score": 0.5,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "flagged",
+    "confidence": 0.0,
+    "explanation": "The declared amount differs from the repair estimate. A reviewer must assess coverage.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "2285cbefa755bfa2983033cd6adeb5b18bb0c4b551717243e5d230b6203bf26d",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        }
+      ]
+    }
+  },
+  "ROUTE-X-H03": {
+    "claim_id": "ROUTE-X-H03",
+    "fraud_score": 0.5,
+    "fraud_signals": [
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "flagged",
+    "confidence": 0.0,
+    "explanation": "The repair estimate predates the declared incident. A reviewer must assess coverage.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "95abdf1fb58e45e92e0eecbdd4ff2af7ad32677bca54601c9424ecb45639adaa",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        }
+      ]
+    }
+  },
+  "ROUTE-X-H04": {
+    "claim_id": "ROUTE-X-H04",
+    "fraud_score": 1.0,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-04"
+    ],
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "needs_human_review": true,
+    "fraud_risk": "high",
+    "confidence": 0.0,
+    "explanation": "The form declares EUR 1760 for an incident on 2028-03-12. The repair estimate totals EUR 1580 and predates the incident (2028-03-11). A fraud reviewer must investigate both discrepancies before coverage can be determined.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "29127137444e49c1217a5a6cb4822f4a68033e4dd8fe182e7a620530c04bcc27",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        },
+        {
+          "method": "text",
+          "line": 4,
+          "excerpt": "Excludes towing."
+        }
+      ]
+    }
+  },
+  "ROUTE-X-H05": {
+    "claim_id": "ROUTE-X-H05",
+    "fraud_score": 0.5,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "fraud_groups": [
+      {
+        "basis": "earlier_preliminary_quote",
+        "signal_ids": [
+          "amount_mismatch",
+          "estimate_predates_incident"
+        ],
+        "contribution": 0.5,
+        "claimant": {
+          "evidence_id": "ev-form-incident",
+          "source_ref": "claim.json#/incident/description",
+          "excerpt": "I attached the earlier preliminary quote in error after a second impact at the car park."
+        },
+        "workshop": {
+          "evidence_id": "ev-repair-estimate",
+          "source_ref": "workshop-document.txt#L4",
+          "excerpt": "Preliminary quotation for earlier damage."
+        },
+        "reason": "The claimant identifies an earlier preliminary quote and the workshop describes it as covering earlier damage. Count its amount and date discrepancies together. Obtain the applicable estimate to verify the current loss."
+      }
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "flagged",
+    "confidence": 0.0,
+    "explanation": "The declared amount differs from the repair estimate. The repair estimate predates the declared incident. The claimant identifies an earlier preliminary quote and the workshop describes it as covering earlier damage. Count its amount and date discrepancies together. Obtain the applicable estimate to verify the current loss. A reviewer must assess coverage.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "c99dab0652e59b50307d02ae577d219068fe17462f9fbd8b6d043657167e6bf4",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        },
+        {
+          "method": "text",
+          "line": 4,
+          "excerpt": "Preliminary quotation for earlier damage."
+        }
+      ]
+    }
+  },
+  "ROUTE-X-F01": {
+    "claim_id": "ROUTE-X-F01",
+    "fraud_score": 1.0,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-04"
+    ],
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "needs_human_review": true,
+    "fraud_risk": "high",
+    "confidence": 0.0,
+    "explanation": "The form declares EUR 6840 for an incident on 2028-04-10. The repair estimate totals EUR 2640 and predates the incident (2028-04-02). A fraud reviewer must investigate both discrepancies before coverage can be determined.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "212ffd966a51f4b45f9d49e84e87a41cdcf09fbaab785e60d1b2f5c9d185252e",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        }
+      ]
+    }
+  },
+  "ROUTE-X-F02": {
+    "claim_id": "ROUTE-X-F02",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "vehicle_identity_comparison": {
+      "identifier": "registration_plate",
+      "result": "mismatch",
+      "claimant": {
+        "value": "VC-897",
+        "excerpt": "Only the right front wing was struck. All charges in the attached estimate are for that damage. My plate is VC-897.",
+        "evidence_id": "ev-form-incident",
+        "source_ref": "claim.json#/incident/description"
+      },
+      "workshop": {
+        "value": "VC-429",
+        "excerpt": "Inspection records only left rear damage. Vehicle plate: VC-429.",
+        "evidence_id": "ev-repair-estimate",
+        "source_ref": "workshop-document.txt#L4"
+      }
+    },
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "unknown",
+    "confidence": 0.0,
+    "explanation": "The claimant reports plate VC-897 and the workshop reports VC-429. Confirm which vehicle the estimate covers. A reviewer must assess coverage.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "796c3e85837109f55e3adb20229f941c1e55842c256091bf497eab75d3c8f366",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        },
+        {
+          "method": "text",
+          "line": 4,
+          "excerpt": "Inspection records only left rear damage. Vehicle plate: VC-429."
+        }
+      ]
+    }
+  },
+  "ROUTE-X-F03": {
+    "claim_id": "ROUTE-X-F03",
+    "fraud_score": 0.5,
+    "fraud_signals": [
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "prior_reimbursement": {
+      "status": "reported_only",
+      "prior_claim_id": "Q-721",
+      "workshop": {
+        "excerpt": "Prior claim repair, same panel. This quotation was already reimbursed under claim Q-721.",
+        "source_ref": "workshop-document.txt#L4",
+        "evidence_id": "ev-repair-estimate"
+      },
+      "history_status": "not_supplied"
+    },
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "flagged",
+    "confidence": 0.0,
+    "explanation": "The repair estimate predates the declared incident. The workshop reports prior reimbursement. Confirm the payment and repair scope before deciding coverage. A reviewer must assess coverage.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "f295a5645260783b9837b719eac20ffbe4f9270f03bcedc6086240808ad28fe3",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        },
+        {
+          "method": "text",
+          "line": 4,
+          "excerpt": "Prior claim repair, same panel. This quotation was already reimbursed under claim Q-721."
+        }
+      ]
+    }
+  },
+  "ROUTE-X-F04": {
+    "claim_id": "ROUTE-X-F04",
+    "fraud_score": 0.5,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "flagged",
+    "confidence": 0.0,
+    "explanation": "The declared amount differs from the repair estimate. A reviewer must assess coverage.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "235fac40dbb82308146fec541a6bad20075d6d7d686e82ba26196c3675254af0",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        },
+        {
+          "method": "text",
+          "line": 4,
+          "excerpt": "Workshop copy: claimant supplied a modified copy increasing the total; garage confirms this original total."
+        }
+      ]
+    }
+  },
+  "ROUTE-X-F05": {
+    "claim_id": "ROUTE-X-F05",
+    "fraud_score": 1.0,
+    "fraud_signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-04"
+    ],
+    "decision": "undetermined",
+    "route": "fraud_review",
+    "needs_human_review": true,
+    "fraud_risk": "high",
+    "confidence": 0.0,
+    "explanation": "The form declares EUR 2360 for an incident on 2028-04-14. The repair estimate totals EUR 920 and predates the incident (2028-04-05). A fraud reviewer must investigate both discrepancies before coverage can be determined.",
+    "workshop_context": {
+      "source": "workshop-document.txt",
+      "sha256": "7901d03df0a5bf213b52aab123c40461adb00834f08e845444389fff22a58625",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 1,
+          "excerpt": "Repair estimate"
+        }
+      ]
+    }
+  }
+}

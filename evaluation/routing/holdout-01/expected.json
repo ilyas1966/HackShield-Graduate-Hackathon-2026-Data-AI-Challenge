@@ -1,0 +1,72 @@
+[
+  {
+    "claim_id": "ROUTE-X-A01",
+    "route": "automatic",
+    "rationale": "In-period collision with corroborating workshop evidence."
+  },
+  {
+    "claim_id": "ROUTE-X-A02",
+    "route": "automatic",
+    "rationale": "Same-day estimate corroborates the declared loss."
+  },
+  {
+    "claim_id": "ROUTE-X-A03",
+    "route": "automatic",
+    "rationale": "Documented collision and matched repair total."
+  },
+  {
+    "claim_id": "ROUTE-X-A04",
+    "route": "automatic",
+    "rationale": "Explicit breakdown with no insured collision."
+  },
+  {
+    "claim_id": "ROUTE-X-H01",
+    "route": "human_review",
+    "rationale": "Repair cost has no supporting estimate."
+  },
+  {
+    "claim_id": "ROUTE-X-H02",
+    "route": "human_review",
+    "rationale": "Modest variance needs reconciliation. No evidence of deception."
+  },
+  {
+    "claim_id": "ROUTE-X-H03",
+    "route": "human_review",
+    "rationale": "One plausible date discrepancy needs confirmation."
+  },
+  {
+    "claim_id": "ROUTE-X-H04",
+    "route": "human_review",
+    "rationale": "Date and amount both differ, with plausible explanations requiring ordinary verification."
+  },
+  {
+    "claim_id": "ROUTE-X-H05",
+    "route": "human_review",
+    "rationale": "Voluntarily disclosed wrong attachment. Obtain the current estimate."
+  },
+  {
+    "claim_id": "ROUTE-X-F01",
+    "route": "fraud_review",
+    "rationale": "Two unexplained material conflicts with the submitted estimate."
+  },
+  {
+    "claim_id": "ROUTE-X-F02",
+    "route": "fraud_review",
+    "rationale": "Opposite impact location plus evidence that the document concerns a different vehicle."
+  },
+  {
+    "claim_id": "ROUTE-X-F03",
+    "route": "fraud_review",
+    "rationale": "Prior reimbursement plus chronology contradict the new-loss declaration."
+  },
+  {
+    "claim_id": "ROUTE-X-F04",
+    "route": "fraud_review",
+    "rationale": "Documented alteration and substantial overstatement warrant specialist review."
+  },
+  {
+    "claim_id": "ROUTE-X-F05",
+    "route": "fraud_review",
+    "rationale": "Materially inflated total and an estimate dated before the declared loss."
+  }
+]

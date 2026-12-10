@@ -1,0 +1,80 @@
+[
+  {
+    "claim_id": "DEMO-C03",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "The front windscreen is chipped."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../raw/vehide/validation/validation/01102020_094657image929398.jpg"
+    ]
+  },
+  {
+    "claim_id": "DEMO-C08",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "There is a small opening in the dark trim beside the tyre, below the arrow."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../raw/vehide/validation/validation/07122020_085019image622214.jpg"
+    ]
+  },
+  {
+    "claim_id": "DEMO-C13",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "One of the rear lamp covers is broken."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../raw/vehide/validation/validation/01102020_094657image929398.jpg"
+    ]
+  },
+  {
+    "claim_id": "DEMO-C14",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "The dark trim is continuous at the spot indicated by the arrow."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../raw/vehide/validation/validation/07122020_085019image622214.jpg"
+    ]
+  },
+  {
+    "claim_id": "DEMO-C16",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "Both rear lamp covers are complete and intact."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../raw/vehide/validation/validation/01102020_094657image929398.jpg"
+    ]
+  },
+  {
+    "claim_id": "DEMO-C35",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-17",
+      "type": "collision",
+      "description": "The rear window is cracked."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../raw/vehide/validation/validation/07122020_085019image622214.jpg"
+    ]
+  }
+]

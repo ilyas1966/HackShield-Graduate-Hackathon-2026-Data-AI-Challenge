@@ -1,0 +1,55 @@
+{
+  "seconds": 9.140067333122715,
+  "exit_code": 0,
+  "output": {
+    "claim_id": "R65",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "undetermined",
+    "route": "human_review",
+    "needs_human_review": true,
+    "fraud_risk": "low",
+    "confidence": 0.0,
+    "explanation": "Coverage requires contextual review. Reviewer questions: Can an estimate or inspection report for the customer's vehicle be provided, given that the submitted estimate applies to a courtesy van?",
+    "context_review": {
+      "model_version": "gemini-3.6-flash",
+      "prompt_version": "context-v1",
+      "packet_sha256": "0a7d83d70f3fe8bc9f10b9f520cb6407ee33878e0a626648c7a17552701b8af9",
+      "findings": [
+        {
+          "question": "Can an estimate or inspection report for the customer's vehicle be provided, given that the submitted estimate applies to a courtesy van?",
+          "citations": [
+            {
+              "evidence_id": "ev-form-incident",
+              "excerpt": "Declared collision on 2026-09-12: A low wall struck the sill. I am submitting the attached estimate for work on my own vehicle."
+            },
+            {
+              "evidence_id": "ev-repair-estimate",
+              "excerpt": "This estimate is for a courtesy van. The customer vehicle has not yet been inspected."
+            }
+          ]
+        }
+      ]
+    },
+    "workshop_context": {
+      "source": "garage.txt",
+      "sha256": "aa0fdf7b33b956fcd6b530f25b2e94ce1d0fef3f04bdd2b55171f95830cef558",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 3,
+          "excerpt": "This estimate is for a courtesy van. The customer vehicle has not yet been inspected."
+        }
+      ]
+    }
+  }
+}

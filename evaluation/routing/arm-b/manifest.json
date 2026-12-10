@@ -1,0 +1,26 @@
+{
+  "archive_sha256": "9d9be9888eb6fd81a3b5603e30c2b8f4975989807fedd72853e315cdca7892f3",
+  "python": "3.14.6 (v3.14.6:c63aec69bd5, Jun 10 2026, 08:07:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "packages": {
+    "jsonschema-specifications": "2025.9.1",
+    "resvg_py": "0.5.0",
+    "pillow": "12.2.0",
+    "numpy": "2.3.5",
+    "jsonschema": "4.25.1",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "attrs": "26.1.0",
+    "pip": "26.1.2"
+  },
+  "tools": {
+    "pdfinfo": "pdfinfo version 26.09.0",
+    "tesseract": "tesseract 5.5.5"
+  },
+  "inputs": {
+    "dossiers.json": "15ded11a2f45d382ce7395269faf85169dc30e786b7b00da8176fa057e30d629",
+    "policy.md": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed",
+    "expected.json": "407a17ca1bb5f26988644a6207ec7bb8316856ea53b18e010562ab6eb7bbac07"
+  },
+  "results_sha256": "7f4f604412a438b7e4395b430caa4a78db08e82eea2a73b8922a6ddbef2c7d72"
+}

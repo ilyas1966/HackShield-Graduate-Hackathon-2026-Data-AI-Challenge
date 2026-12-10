@@ -1,0 +1,18 @@
+{
+  "K47": {
+    "route": "human_review",
+    "rationale": "Resolve whether the quoted replacement is eligible when repair is feasible."
+  },
+  "M83": {
+    "route": "automatic",
+    "rationale": "Matched loss, operation, price and date; no material unresolved point."
+  },
+  "J29": {
+    "route": "fraud_review",
+    "rationale": "Both the claimed chronology and substantial amount contradict the workshop document, with no explanation."
+  },
+  "R65": {
+    "route": "human_review",
+    "rationale": "Workshop describes a different repair subject; request the applicable estimate."
+  }
+}

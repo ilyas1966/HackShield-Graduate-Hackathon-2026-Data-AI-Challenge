@@ -1,0 +1,1004 @@
+{
+  "manifest_sha256": "a0cf01f4280d774268c2e85c4f3d9fc6823290a491cbae7f16d8e73b9e4fc314",
+  "photos": 128,
+  "iou_threshold": 0.5,
+  "model_id": "vehide-texture-locator-v1",
+  "weights_sha256": "e0defd6b977dffa5d7cf806ef578a3a9b670614a1f1359b8888a3125da9eb846",
+  "input_errors": 0,
+  "detector": {
+    "tp": 16,
+    "fp": 165,
+    "fn": 333,
+    "precision": 0.08839779005524862,
+    "recall": 0.045845272206303724,
+    "f1": 0.06037735849056604,
+    "photos_with_detections": 101,
+    "photos_without_detections": 27,
+    "photos_with_correct_localization": 16,
+    "photos_with_reference_damage": 128,
+    "by_category": {
+      "be_den": {
+        "regions": 28,
+        "matched": 3,
+        "recall": 0.10714285714285714
+      },
+      "mat_bo_phan": {
+        "regions": 22,
+        "matched": 3,
+        "recall": 0.13636363636363635
+      },
+      "mop_lom": {
+        "regions": 58,
+        "matched": 1,
+        "recall": 0.017241379310344827
+      },
+      "rach": {
+        "regions": 38,
+        "matched": 1,
+        "recall": 0.02631578947368421
+      },
+      "thung": {
+        "regions": 21,
+        "matched": 0,
+        "recall": 0.0
+      },
+      "tray_son": {
+        "regions": 161,
+        "matched": 2,
+        "recall": 0.012422360248447204
+      },
+      "vo_kinh": {
+        "regions": 21,
+        "matched": 6,
+        "recall": 0.2857142857142857
+      }
+    }
+  },
+  "central_box_baseline": {
+    "tp": 17,
+    "fp": 111,
+    "fn": 332,
+    "precision": 0.1328125,
+    "recall": 0.04871060171919771,
+    "f1": 0.07127882599580712,
+    "photos_with_detections": 128,
+    "photos_without_detections": 0,
+    "photos_with_correct_localization": 17,
+    "photos_with_reference_damage": 128,
+    "by_category": {
+      "be_den": {
+        "regions": 28,
+        "matched": 7,
+        "recall": 0.25
+      },
+      "mat_bo_phan": {
+        "regions": 22,
+        "matched": 2,
+        "recall": 0.09090909090909091
+      },
+      "mop_lom": {
+        "regions": 58,
+        "matched": 3,
+        "recall": 0.05172413793103448
+      },
+      "rach": {
+        "regions": 38,
+        "matched": 1,
+        "recall": 0.02631578947368421
+      },
+      "thung": {
+        "regions": 21,
+        "matched": 0,
+        "recall": 0.0
+      },
+      "tray_son": {
+        "regions": 161,
+        "matched": 3,
+        "recall": 0.018633540372670808
+      },
+      "vo_kinh": {
+        "regions": 21,
+        "matched": 1,
+        "recall": 0.047619047619047616
+      }
+    }
+  },
+  "per_photo": [
+    {
+      "name": "27102020_092130image829752.jpg",
+      "reference_count": 3,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "19102020_120812image786271.jpg",
+      "reference_count": 4,
+      "detection_count": 1,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "74360_9_0_39_C5CFE23B.jpg",
+      "reference_count": 2,
+      "detection_count": 3,
+      "matches": 1,
+      "baseline_matches": 1
+    },
+    {
+      "name": "09012020_085301image222058.jpg",
+      "reference_count": 2,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "31012020_101715image363974.jpg",
+      "reference_count": 4,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "06012020_140319image599230.jpg",
+      "reference_count": 2,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "04012020_094624image919387.jpg",
+      "reference_count": 3,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "17012020_105910image894827.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "Thumbnailz1703770318677_42fc73688159420d616b7a8e9ab47452.jpg",
+      "reference_count": 1,
+      "detection_count": 3,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "03012020_105645image654309.jpg",
+      "reference_count": 4,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "10112020_081904image851483.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08012020_092021image964853.jpg",
+      "reference_count": 1,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "04012020_084316image494684.jpg",
+      "reference_count": 4,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08012020_084714image71668.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "10012020_082003image545067.jpg",
+      "reference_count": 2,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "28102020_113219image885266.jpg",
+      "reference_count": 3,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "07012020_101524image214396.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "z2126861167566_9574e898aa3bf090131910e70004b1b8.jpg",
+      "reference_count": 3,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "31012020_095646image675102.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "15012020_094929image609879.jpg",
+      "reference_count": 2,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "02012020_095949image962078.jpg",
+      "reference_count": 2,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "16012020_163623image450303.jpg",
+      "reference_count": 1,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "20012020_084043image926043.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "07102020_104115image767222.jpg",
+      "reference_count": 10,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "13012020_144114image337165.jpg",
+      "reference_count": 3,
+      "detection_count": 4,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "06012020_115819image590212.jpg",
+      "reference_count": 5,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "26102020_084911image684891.jpg",
+      "reference_count": 11,
+      "detection_count": 3,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "19012020_112223image846218.jpg",
+      "reference_count": 5,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "09012020_135117image675361.jpg",
+      "reference_count": 2,
+      "detection_count": 3,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "23102020_163456image819674.jpg",
+      "reference_count": 5,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "10102020_090018image195907.jpg",
+      "reference_count": 3,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "16012020_073356image698982.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08012020_114145image591985.jpg",
+      "reference_count": 4,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08012020_100243image914005.jpg",
+      "reference_count": 2,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "03022020_150456image446645.jpg",
+      "reference_count": 5,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "03012020_144233image247669.jpg",
+      "reference_count": 3,
+      "detection_count": 5,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "09012020_090859image420642.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "07012020_104758image280985.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "21012020_111440image850296.jpg",
+      "reference_count": 1,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "19102020_092857image691394.jpg",
+      "reference_count": 7,
+      "detection_count": 3,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "10012020_104459image302842.jpg",
+      "reference_count": 3,
+      "detection_count": 3,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "06012020_100229image157591.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "02012020_160145image351631.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "09012020_112605image555551.jpg",
+      "reference_count": 4,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "09012020_093313image930803.jpg",
+      "reference_count": 3,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "02012020_114559image109065.jpg",
+      "reference_count": 3,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "72330_16_35_5_223.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "20012020_092857image20809.jpg",
+      "reference_count": 5,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08012020_091005image463945.jpg",
+      "reference_count": 3,
+      "detection_count": 3,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "27102020_085434image798353.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "Thumbnailz1707219049144_6f4f8f92019f66077beb5a76556e637a.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "15012020_090031image181448.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "14102020_110945image366995.jpg",
+      "reference_count": 4,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "19102020_103156image469640.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "02122020_154438image489932.jpg",
+      "reference_count": 4,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "03012020_104110image525152.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "Thumbnailz2128906707290_5e6df89ffac43bfdd859984a8cdbd182.jpg",
+      "reference_count": 2,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "13012020_111727image208739.jpg",
+      "reference_count": 2,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "z1707452076312_ff19ac8bf7b246d245ea4a162d7f6a8e.jpg",
+      "reference_count": 1,
+      "detection_count": 4,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "16012020_115545image690683.jpg",
+      "reference_count": 2,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "22062020_091913image548012.jpg",
+      "reference_count": 4,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "15012020_114256image146396.jpg",
+      "reference_count": 1,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "30102020_085534image243364.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "21012020_093944image724945.jpg",
+      "reference_count": 1,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "13012020_095231image258771.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "21012020_091014image871556.jpg",
+      "reference_count": 2,
+      "detection_count": 4,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "10012020_141146image879815.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "17012020_091928image279613.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "08012020_092538image898294.jpg",
+      "reference_count": 3,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "03012020_104935image590464.jpg",
+      "reference_count": 3,
+      "detection_count": 5,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "21012020_081608image132753.jpg",
+      "reference_count": 4,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "07012020_100557image338664.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "Thumbnailz2145291862522_170a2ca6d741a20355e5ed0da2b83e19.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "07012020_082631image953315.jpg",
+      "reference_count": 1,
+      "detection_count": 4,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "z2613326154641_3d42f55f8609612f4dc791ca20b72243.jpg",
+      "reference_count": 7,
+      "detection_count": 2,
+      "matches": 1,
+      "baseline_matches": 1
+    },
+    {
+      "name": "13012020_110338image544489.jpg",
+      "reference_count": 4,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "20012020_151122image351138.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "02012020_141913image225797.jpg",
+      "reference_count": 2,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "19012020_112141image932254.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "02012020_114612image89061.jpg",
+      "reference_count": 1,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "02012020_152327image371170.jpg",
+      "reference_count": 3,
+      "detection_count": 3,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "21012020_093721image804543.jpg",
+      "reference_count": 2,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "17012020_094115image667095.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "11012020_102150image585610.jpg",
+      "reference_count": 7,
+      "detection_count": 1,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "09102020_144139image107979.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "16102020_103155image321465.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 1,
+      "baseline_matches": 1
+    },
+    {
+      "name": "16102020_084157image884547.jpg",
+      "reference_count": 6,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "03012020_100133image545332.jpg",
+      "reference_count": 1,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "07012020_141651image616045.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "20012020_091631image864711.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "23112020_094056image483758.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "21012020_094800image109296.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "06012020_095121image119593.jpg",
+      "reference_count": 3,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "08102020_070311image974267.jpg",
+      "reference_count": 5,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "07012020_160242image58606.jpg",
+      "reference_count": 6,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "21012020_082723image818988.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08012020_131131image53458.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "09012020_135218image676124.jpg",
+      "reference_count": 3,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "17012020_134843image889715.jpg",
+      "reference_count": 1,
+      "detection_count": 4,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "31012020_082454image788913.jpg",
+      "reference_count": 1,
+      "detection_count": 3,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "10012020_113521image546676.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "21012020_082452image288716.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "03012020_155735image680793.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "19102020_094449image312799.jpg",
+      "reference_count": 13,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08012020_103943image126781.jpg",
+      "reference_count": 2,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08102020_160654image881902.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "07012020_141255image703663.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "30012020_103844image216270.jpg",
+      "reference_count": 7,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "06012020_094807image930823.jpg",
+      "reference_count": 5,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "24112020_103352image905652.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "27022020_121259image880413.jpg",
+      "reference_count": 1,
+      "detection_count": 3,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "10102020_090101image947937.jpg",
+      "reference_count": 5,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "06012020_100816image310017.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "09012020_115335image743751.jpg",
+      "reference_count": 6,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "16012020_090207image365529.jpg",
+      "reference_count": 2,
+      "detection_count": 4,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "22102020_141152image139878.jpg",
+      "reference_count": 9,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "03012020_100644image965587.jpg",
+      "reference_count": 1,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "15012020_085505image15760.jpg",
+      "reference_count": 4,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08012020_083111image394681.jpg",
+      "reference_count": 3,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "16102020_100815image916902.jpg",
+      "reference_count": 3,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "17062020_145750image349587.jpg",
+      "reference_count": 3,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "13012020_084225image361320.jpg",
+      "reference_count": 6,
+      "detection_count": 1,
+      "matches": 1,
+      "baseline_matches": 0
+    },
+    {
+      "name": "13112020_115826image809696.jpg",
+      "reference_count": 5,
+      "detection_count": 3,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "07012020_160252image707604.jpg",
+      "reference_count": 2,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "10012020_094803image388507.jpg",
+      "reference_count": 2,
+      "detection_count": 0,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "31012020_101717image226390.jpg",
+      "reference_count": 2,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 0
+    },
+    {
+      "name": "08012020_101943image449961.jpg",
+      "reference_count": 1,
+      "detection_count": 1,
+      "matches": 0,
+      "baseline_matches": 1
+    },
+    {
+      "name": "z2112236138426_4b85dce0b6a03035979273f4b9207b33.jpg",
+      "reference_count": 1,
+      "detection_count": 2,
+      "matches": 0,
+      "baseline_matches": 0
+    }
+  ]
+}

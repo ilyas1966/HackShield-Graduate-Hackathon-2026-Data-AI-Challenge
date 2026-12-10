@@ -1,0 +1,208 @@
+{
+  "schema_version": 2,
+  "identity_check_version": 1,
+  "quote_grouping_version": 1,
+  "payment_check_version": 1,
+  "claim_id": "J29",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident",
+      "source_type": "form",
+      "source_ref": "claim.json#/incident",
+      "claim": "Declared collision on 2026-09-12: A loading trolley dented the bonnet on 12 September. I obtained the attached estimate afterwards and copied its total exactly.",
+      "confidence": 1.0,
+      "attributes": {
+        "date": "2026-09-12",
+        "description": "A loading trolley dented the bonnet on 12 September. I obtained the attached estimate afterwards and copied its total exactly.",
+        "type": "collision"
+      }
+    },
+    {
+      "evidence_id": "ev-form-amount",
+      "source_type": "form",
+      "source_ref": "claim.json#/incident/estimated_amount_eur",
+      "claim": "The claimant declared an estimated amount of 3880 EUR.",
+      "confidence": 1.0,
+      "attributes": {
+        "amount_eur": 3880
+      }
+    },
+    {
+      "evidence_id": "ev-policy-terms",
+      "source_type": "contract",
+      "source_ref": "claim.json#/policy",
+      "claim": "Policy details supplied with the standalone claim.",
+      "confidence": 1.0,
+      "attributes": {
+        "policy_id": "Motor-P",
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31",
+        "coverage": [
+          "collision_damage"
+        ],
+        "deductible_eur": 160,
+        "contract_ref": "policy.md"
+      }
+    },
+    {
+      "evidence_id": "ev-repair-estimate",
+      "source_type": "text",
+      "source_ref": "garage.txt#L1-L2",
+      "claim": "The repair estimate dated 2026-09-02 totals 1410 EUR.",
+      "confidence": 1.0,
+      "attributes": {
+        "reported_statements": [
+          {
+            "method": "text",
+            "line": 3,
+            "excerpt": "This is the complete quotation; no supplementary work is listed."
+          }
+        ],
+        "amount_eur": 1410,
+        "date": "2026-09-02",
+        "sha256": "5487a35fc05be5affeed1e63095c063f9bc53a9c7966914ebe22f84fd33e9b2f",
+        "provenance": {
+          "date": {
+            "method": "text",
+            "line": 1,
+            "excerpt": "Estimate date: 2026-09-02"
+          },
+          "amount_eur": {
+            "method": "text",
+            "line": 2,
+            "excerpt": "Estimate total: 1410 EUR"
+          }
+        }
+      }
+    },
+    {
+      "evidence_id": "ev-clause-c-01",
+      "source_type": "contract",
+      "source_ref": "policy.md#L3-L6",
+      "claim": "Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+      "confidence": 1.0,
+      "attributes": {
+        "clause_id": "C-01",
+        "title": "Collision damage",
+        "document_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+      }
+    },
+    {
+      "evidence_id": "ev-clause-c-02",
+      "source_type": "contract",
+      "source_ref": "policy.md#L7-L10",
+      "claim": "Mechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+      "confidence": 1.0,
+      "attributes": {
+        "clause_id": "C-02",
+        "title": "Mechanical failure",
+        "document_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+      }
+    },
+    {
+      "evidence_id": "ev-clause-c-03",
+      "source_type": "contract",
+      "source_ref": "policy.md#L11-L14",
+      "claim": "The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+      "confidence": 1.0,
+      "attributes": {
+        "clause_id": "C-03",
+        "title": "Evidence requirement",
+        "document_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+      }
+    },
+    {
+      "evidence_id": "ev-clause-c-04",
+      "source_type": "contract",
+      "source_ref": "policy.md#L15-L18",
+      "claim": "Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+      "confidence": 1.0,
+      "attributes": {
+        "clause_id": "C-04",
+        "title": "Fraud review",
+        "document_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+      }
+    },
+    {
+      "evidence_id": "ev-clause-c-05",
+      "source_type": "contract",
+      "source_ref": "policy.md#L19-L21",
+      "claim": "When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+      "confidence": 1.0,
+      "attributes": {
+        "clause_id": "C-05",
+        "title": "Deductible",
+        "document_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-index",
+      "source_type": "contract",
+      "source_ref": "policy.md",
+      "claim": "Clause inventory extracted from the bound policy wording.",
+      "confidence": 1.0,
+      "attributes": {
+        "clause_ids": [
+          "C-01",
+          "C-02",
+          "C-03",
+          "C-04",
+          "C-05"
+        ],
+        "document_sha256": "b6cbb4cb10a143c7ccc60ef38c4979aba9ba069db5145b78f89c76cc9235aaed",
+        "policy_id": "Motor-P"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 1.0,
+    "signals": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ],
+    "findings": [
+      {
+        "signal_id": "amount_mismatch",
+        "reason": "The declared amount differs from the repair estimate.",
+        "evidence_ids": [
+          "ev-form-amount",
+          "ev-repair-estimate"
+        ]
+      },
+      {
+        "signal_id": "estimate_predates_incident",
+        "reason": "The repair estimate predates the declared incident.",
+        "evidence_ids": [
+          "ev-form-incident",
+          "ev-repair-estimate"
+        ]
+      }
+    ]
+  },
+  "consistency": {
+    "status": "inconsistent",
+    "issues": [
+      "The declared amount differs from the repair estimate.",
+      "The repair estimate predates the declared incident."
+    ]
+  },
+  "stage_outcomes": [],
+  "contract_finding": {
+    "citations": [
+      "C-01",
+      "C-04"
+    ],
+    "issues": []
+  },
+  "attachment_manifest": [
+    {
+      "source_ref": "garage.txt",
+      "declared_type": "document",
+      "format": "text",
+      "role": "repair_estimate",
+      "status": "classified",
+      "sha256": "5487a35fc05be5affeed1e63095c063f9bc53a9c7966914ebe22f84fd33e9b2f"
+    }
+  ]
+}

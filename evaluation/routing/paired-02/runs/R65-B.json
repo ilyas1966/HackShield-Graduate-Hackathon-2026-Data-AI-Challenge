@@ -1,0 +1,36 @@
+{
+  "seconds": 0.17605287511833012,
+  "exit_code": 0,
+  "output": {
+    "claim_id": "R65",
+    "fraud_score": 0.0,
+    "fraud_signals": [],
+    "citations": [
+      "ev-form-incident",
+      "ev-form-amount",
+      "ev-policy-terms",
+      "ev-repair-estimate",
+      "C-01",
+      "C-05"
+    ],
+    "decision": "covered",
+    "route": "automatic",
+    "needs_human_review": false,
+    "fraud_risk": "low",
+    "eligible_amount_eur": 1180,
+    "confidence": 1.0,
+    "explanation": "The reported collision falls within the policy period and the declared amount matches the repair estimate of EUR 1340.00. The policy deductible is EUR 160.00, leaving EUR 1180.00 eligible.",
+    "workshop_context": {
+      "source": "garage.txt",
+      "sha256": "aa0fdf7b33b956fcd6b530f25b2e94ce1d0fef3f04bdd2b55171f95830cef558",
+      "evidence_id": "ev-repair-estimate",
+      "statements": [
+        {
+          "method": "text",
+          "line": 3,
+          "excerpt": "This estimate is for a courtesy van. The customer vehicle has not yet been inspected."
+        }
+      ]
+    }
+  }
+}

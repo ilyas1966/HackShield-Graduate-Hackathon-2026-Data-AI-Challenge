@@ -1,0 +1,2729 @@
+{
+  "unreadable_photos": [
+    "24032020_140438image435324.jpg"
+  ],
+  "artifacts": {
+    "current": {
+      "model_id": "vehide-texture-locator-v1",
+      "weights_sha256": "e0defd6b977dffa5d7cf806ef578a3a9b670614a1f1359b8888a3125da9eb846"
+    },
+    "challenger": {
+      "model_id": "vehide-spatial-v2",
+      "weights_sha256": "4286b8351821c7e207e5c56ff10cb2d3ac59fce90891bbee17dd651c441573a6"
+    }
+  },
+  "manifest_sha256": "b2289a86c47733689b9a50bd4a4d14acb8b94dcbd2b1e68c6068642f182de8a6",
+  "photos": 128,
+  "iou_threshold": 0.5,
+  "methods": {
+    "current": {
+      "tp": 38,
+      "fp": 147,
+      "fn": 291,
+      "precision": 0.20540540540540542,
+      "recall": 0.11550151975683891,
+      "f1": 0.14785992217898833,
+      "photos_with_detections": 98,
+      "photos_without_detections": 30,
+      "photos_with_correct_localization": 38,
+      "photos_with_reference_damage": 128,
+      "by_category": {
+        "be_den": {
+          "regions": 29,
+          "matched": 5,
+          "recall": 0.1724137931034483
+        },
+        "mat_bo_phan": {
+          "regions": 23,
+          "matched": 9,
+          "recall": 0.391304347826087
+        },
+        "mop_lom": {
+          "regions": 64,
+          "matched": 6,
+          "recall": 0.09375
+        },
+        "rach": {
+          "regions": 53,
+          "matched": 2,
+          "recall": 0.03773584905660377
+        },
+        "thung": {
+          "regions": 21,
+          "matched": 1,
+          "recall": 0.047619047619047616
+        },
+        "tray_son": {
+          "regions": 117,
+          "matched": 5,
+          "recall": 0.042735042735042736
+        },
+        "vo_kinh": {
+          "regions": 22,
+          "matched": 10,
+          "recall": 0.45454545454545453
+        }
+      }
+    },
+    "challenger": {
+      "tp": 42,
+      "fp": 124,
+      "fn": 287,
+      "precision": 0.25301204819277107,
+      "recall": 0.1276595744680851,
+      "f1": 0.1696969696969697,
+      "photos_with_detections": 113,
+      "photos_without_detections": 15,
+      "photos_with_correct_localization": 41,
+      "photos_with_reference_damage": 128,
+      "by_category": {
+        "be_den": {
+          "regions": 29,
+          "matched": 3,
+          "recall": 0.10344827586206896
+        },
+        "mat_bo_phan": {
+          "regions": 23,
+          "matched": 10,
+          "recall": 0.43478260869565216
+        },
+        "mop_lom": {
+          "regions": 64,
+          "matched": 9,
+          "recall": 0.140625
+        },
+        "rach": {
+          "regions": 53,
+          "matched": 4,
+          "recall": 0.07547169811320754
+        },
+        "thung": {
+          "regions": 21,
+          "matched": 0,
+          "recall": 0.0
+        },
+        "tray_son": {
+          "regions": 117,
+          "matched": 5,
+          "recall": 0.042735042735042736
+        },
+        "vo_kinh": {
+          "regions": 22,
+          "matched": 11,
+          "recall": 0.5
+        }
+      }
+    },
+    "center_box": {
+      "tp": 10,
+      "fp": 117,
+      "fn": 319,
+      "precision": 0.07874015748031496,
+      "recall": 0.030395136778115502,
+      "f1": 0.043859649122807015,
+      "photos_with_detections": 127,
+      "photos_without_detections": 1,
+      "photos_with_correct_localization": 10,
+      "photos_with_reference_damage": 128,
+      "by_category": {
+        "be_den": {
+          "regions": 29,
+          "matched": 2,
+          "recall": 0.06896551724137931
+        },
+        "mat_bo_phan": {
+          "regions": 23,
+          "matched": 2,
+          "recall": 0.08695652173913043
+        },
+        "mop_lom": {
+          "regions": 64,
+          "matched": 3,
+          "recall": 0.046875
+        },
+        "rach": {
+          "regions": 53,
+          "matched": 1,
+          "recall": 0.018867924528301886
+        },
+        "thung": {
+          "regions": 21,
+          "matched": 0,
+          "recall": 0.0
+        },
+        "tray_son": {
+          "regions": 117,
+          "matched": 0,
+          "recall": 0.0
+        },
+        "vo_kinh": {
+          "regions": 22,
+          "matched": 2,
+          "recall": 0.09090909090909091
+        }
+      }
+    }
+  },
+  "per_photo": [
+    {
+      "name": "06112020_151341image932606.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "23012020_104145image483476.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "02012020_151730image360586.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        }
+      }
+    },
+    {
+      "name": "12102020_085557image824706.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "20012020_092049image563304.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "21102020_100238image290933.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 5
+        }
+      }
+    },
+    {
+      "name": "15012020_084235image238228.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "14012020_095524image276238.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "20012020_090857image810321.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "16012020_143809image265847.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        }
+      }
+    },
+    {
+      "name": "Thumbnailz2158051655091_deb0b0ea511519071c1f1b4db285853e.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "name": "ThumbnailH_(9).jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 4
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "30012020_105319image819128.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "07012020_103423image802476.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "12102020_145351image788673.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "08012020_101619image572680.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "06102020_133340image693926.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "20072020_093220image349316.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 5
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        }
+      }
+    },
+    {
+      "name": "28122020_105309image402380.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "14012020_111655image398705.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "z1690241779363_e765d72b3f3f38ae1efd50ffc2d4f8d5.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "31012020_103601image523781.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "24112020_095017image896092.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "16012020_143450image425960.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "31012020_101039image194763.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 7
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 6
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 7
+        }
+      }
+    },
+    {
+      "name": "12102020_115311image653152.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "06012020_084712image913220.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "Thumbnail14092020_083537image701884.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "22012020_084821image447388.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "19102020_140430image163466.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "07012020_135507image631034.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "16102020_084758image36830.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "22102020_082742image892830.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "02012020_114556image218441.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "03012020_100635image276413.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "Thumbnailz1709741708669_52005e49cadf58893d47ecafb165a62a.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "05102020_084644image951530.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "name": "29102020_090547image494474.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        }
+      }
+    },
+    {
+      "name": "20012020_102344image868999.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "06012020_150232image288283.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "26102020_101229image694086.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 8
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 7
+        }
+      }
+    },
+    {
+      "name": "06012020_084843image308424.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "18012020_104940image627161.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "27042020_140403image301965.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "28102020_151218image769523.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "09012020_140357image518670.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "16012020_093139image241248.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 4
+        },
+        "challenger": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        }
+      }
+    },
+    {
+      "name": "06102020_090553image792165.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "16012020_093410image330047.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "10012020_091207image384695.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 5
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        }
+      }
+    },
+    {
+      "name": "06012020_112551image135047.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "14022020_151559image151924.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "15012020_113316image821866.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "16112020_082808image504828.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "06012020_094828image737592.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 6
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        }
+      }
+    },
+    {
+      "name": "10012020_095201image228946.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "02102020_094004image295674.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "12102020_083841image565431.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "07012020_102411image315544.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 6
+        }
+      }
+    },
+    {
+      "name": "29062020_165733image264143.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "03012020_100958image772946.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "04022020_083325image421307.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "16012020_154744image810488.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "02012020_100107image90635.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "24032020_140438image435324.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "15102020_102048image790104.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "09102020_081356image414074.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "18012020_155225image836762.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "20012020_150223image392797.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "15012020_110214image270796.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 4,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "01042020_091351image21145.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "8951_8_36_25_0210AE3A.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 4
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "15012020_083707image740270.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "10012020_095152image605912.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "06012020_123409image336621.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "05012020_094248image777441.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "16012020_090500image538254.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 8
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 8
+        }
+      }
+    },
+    {
+      "name": "02012020_083643image180641.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "09012020_075549image668053.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "aa6363ba9ab262ec3ba3.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        }
+      }
+    },
+    {
+      "name": "13012020_152116image15086.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "20012020_085408image7149.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "28122020_113549image455308.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "06012020_115753image303006.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "z2128327908456_bc0eced4201545953e45df2c688f9570.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "14012020_103059image63327.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "Thumbnaildbd507cb378fcfd1969e.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "30012020_103735image438064.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 4,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "17012020_140822image39141.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "05102020_143030image651368.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "08102020_101512image653750.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "08012020_102410image781350.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "16012020_092721image446088.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "31102020_103003image135384.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "08102020_104216image539597.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        }
+      }
+    },
+    {
+      "name": "31012020_102918image173233.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "05032020_153445image701010.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "name": "06012020_104823image522312.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "09012020_111428image255198.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "31012020_084305image287248.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        }
+      }
+    },
+    {
+      "name": "30012020_143312image777874.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "10012020_105702image349081.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "17112020_100837image454414.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        }
+      }
+    },
+    {
+      "name": "73948_12_9_11_FB74EF81.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 3,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "09012020_111849image452276.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "09012020_094700image726803.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 4
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 4
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "02012020_135925image524232.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "17012020_111926image733794.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "115779_15_38_37_1729D3DD.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "10082020_092043image317210.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "07012020_095238image574722.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "11693_10_51_36_7F3CF901.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 2,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "17012020_140434image487775.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 12
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 12
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 12
+        }
+      }
+    },
+    {
+      "name": "13012020_142144image178228.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "20112020_095546image374970.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "z1699938881200_a7722abc3eecce5c642193fb27051ac8.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "06012020_105458image675446.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "18012020_152109image596983.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 8
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 8
+        }
+      }
+    },
+    {
+      "name": "20012020_162656image322671.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 4
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "30012020_114202image654987.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "15012020_120058image417214.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 11
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 11
+        }
+      }
+    },
+    {
+      "name": "06022020_085122image701809.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 0
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    },
+    {
+      "name": "12102020_100954image849774.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 4,
+          "fn": 4
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "06012020_121156image204664.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "07012020_135425image175530.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        },
+        "center_box": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        }
+      }
+    },
+    {
+      "name": "28122020_100425image816438.jpg",
+      "counts": {
+        "current": {
+          "tp": 1,
+          "fp": 1,
+          "fn": 3
+        },
+        "challenger": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 3
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      }
+    },
+    {
+      "name": "13102020_083005image510654.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 5
+        }
+      }
+    },
+    {
+      "name": "06012020_103610image322644.jpg",
+      "counts": {
+        "current": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "challenger": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "center_box": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        }
+      }
+    }
+  ]
+}

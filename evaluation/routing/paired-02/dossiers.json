@@ -1,0 +1,18 @@
+{
+  "K47": {
+    "claim.json": "{\"domain\": \"auto\", \"claim_id\": \"K47\", \"incident\": {\"type\": \"collision\", \"date\": \"2026-09-12\", \"description\": \"A reversing truck bent the tailgate. I am claiming its replacement.\", \"estimated_amount_eur\": 1920}, \"policy\": {\"policy_id\": \"Motor-P\", \"effective_from\": \"2026-01-01\", \"effective_to\": \"2026-12-31\", \"coverage\": [\"collision_damage\"], \"deductible_eur\": 160, \"contract_ref\": \"policy.md\"}, \"attachments\": [{\"type\": \"document\", \"path\": \"garage.txt\"}]}",
+    "garage.txt": "Estimate date: 2026-09-15\nEstimate total: 1920 EUR\nThe tailgate can be repaired without replacement. The quoted total covers replacement only."
+  },
+  "M83": {
+    "claim.json": "{\"domain\": \"auto\", \"claim_id\": \"M83\", \"incident\": {\"type\": \"collision\", \"date\": \"2026-09-12\", \"description\": \"I hit a gatepost. The estimate is for refinishing the scraped passenger door.\", \"estimated_amount_eur\": 890}, \"policy\": {\"policy_id\": \"Motor-P\", \"effective_from\": \"2026-01-01\", \"effective_to\": \"2026-12-31\", \"coverage\": [\"collision_damage\"], \"deductible_eur\": 160, \"contract_ref\": \"policy.md\"}, \"attachments\": [{\"type\": \"document\", \"path\": \"garage.txt\"}]}",
+    "garage.txt": "Estimate date: 2026-09-15\nEstimate total: 890 EUR\nScrape confined to passenger door. Total covers refinishing that door only."
+  },
+  "J29": {
+    "claim.json": "{\"domain\": \"auto\", \"claim_id\": \"J29\", \"incident\": {\"type\": \"collision\", \"date\": \"2026-09-12\", \"description\": \"A loading trolley dented the bonnet on 12 September. I obtained the attached estimate afterwards and copied its total exactly.\", \"estimated_amount_eur\": 3880}, \"policy\": {\"policy_id\": \"Motor-P\", \"effective_from\": \"2026-01-01\", \"effective_to\": \"2026-12-31\", \"coverage\": [\"collision_damage\"], \"deductible_eur\": 160, \"contract_ref\": \"policy.md\"}, \"attachments\": [{\"type\": \"document\", \"path\": \"garage.txt\"}]}",
+    "garage.txt": "Estimate date: 2026-09-02\nEstimate total: 1410 EUR\nThis is the complete quotation; no supplementary work is listed."
+  },
+  "R65": {
+    "claim.json": "{\"domain\": \"auto\", \"claim_id\": \"R65\", \"incident\": {\"type\": \"collision\", \"date\": \"2026-09-12\", \"description\": \"A low wall struck the sill. I am submitting the attached estimate for work on my own vehicle.\", \"estimated_amount_eur\": 1340}, \"policy\": {\"policy_id\": \"Motor-P\", \"effective_from\": \"2026-01-01\", \"effective_to\": \"2026-12-31\", \"coverage\": [\"collision_damage\"], \"deductible_eur\": 160, \"contract_ref\": \"policy.md\"}, \"attachments\": [{\"type\": \"document\", \"path\": \"garage.txt\"}]}",
+    "garage.txt": "Estimate date: 2026-09-14\nEstimate total: 1340 EUR\nThis estimate is for a courtesy van. The customer vehicle has not yet been inspected."
+  }
+}
