@@ -1,0 +1,23 @@
+{
+  "seconds": 2.257528332993388,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"verdict\": \"insufficient_evidence\", \"reason\": \"No image is provided to observe the condition of the rear window.\"}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 73,
+      "candidatesTokenCount": 28,
+      "totalTokenCount": 359,
+      "thoughtsTokenCount": 258
+    }
+  }
+}

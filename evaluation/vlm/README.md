@@ -40,4 +40,20 @@ The completed sample contains six statements across P01 and P02. All 18 explanat
 | B · Evidence-first | 4/6 | 2/6 | 2/6 | 1/4 | 8 | 5.6 |
 | Text only | 3/6 | 1/6 | 1/6 | 0/4 | 6 | 4.0 |
 
-All three methods had zero false contradictions on the two insufficient-evidence cases. B missed a visible opening on P01 and twice described P02's visible cracks as internal. The free-tier estimate for the 20 successful requests was USD 0. Latency includes extraction amortized across B's three statements per photo and excludes deliberate pacing. This two-photo sample supports a demo choice and leaves general accuracy uncertain. Reproduce the archived counts from the completed local review sheets with the score command above, adding `--photo P01` or `--photo P02` and using `deadline-gold.csv` and zero token rates. [Per-photo scored results](pilot-results.json)
+All three methods had zero false contradictions on the two insufficient-evidence cases. B missed a visible opening on P01 and twice described P02's visible cracks as internal. The free-tier estimate for the 20 successful requests was USD 0. Latency includes extraction amortized across B's three statements per photo and excludes deliberate pacing. This two-photo sample supports a demo choice and leaves general accuracy uncertain.
+
+### Reproduce the six-pair pilot offline
+
+From the repository root, after installing the README dependencies, run
+
+```sh
+for photo in P01 P02; do
+  env -u GEMINI_API_KEY .venv/bin/python evaluation/vlm/pilot.py score \
+    --photo "$photo" --gold evaluation/vlm/archive/gold.csv --out evaluation/vlm/archive \
+    --input-rate 0 --cached-rate 0 --output-rate 0
+done
+```
+
+Compare the three output rows per photo with [the recorded scores](pilot-results.json). The archive includes the adjudicated labels, blind judgments, grading keys, extracted observations, final model answers, token counts and measured round-trip times. The visual reference notes were drafted by the assistant. The team reported agreement on the six verdicts.
+
+The repo distributes text evidence and photo hashes. The original VehiDE photos and the reviewer PDF embedding them stay local under the project’s [dataset distribution instructions](../../data/vehide/README.md). Obtain the originals separately to inspect the pixels. Individual working sheets stay local to preserve reviewer privacy. The published records omit provider response identifiers, opaque signatures and request payloads. Scoring uses the final answers and requires neither image files nor a provider account.

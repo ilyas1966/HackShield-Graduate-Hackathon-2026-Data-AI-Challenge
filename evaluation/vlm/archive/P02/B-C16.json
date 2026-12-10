@@ -1,0 +1,23 @@
+{
+  "seconds": 2.702571916161105,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"verdict\": \"contradicts\", \"reason\": \"The outer clear/red lens of the rear left taillight assembly has visible cracks and internal surface fractures near the lower center section.\", \"evidence_ids\": [\"ev-p02-1\"]}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 911,
+      "candidatesTokenCount": 52,
+      "totalTokenCount": 1235,
+      "thoughtsTokenCount": 272
+    }
+  }
+}

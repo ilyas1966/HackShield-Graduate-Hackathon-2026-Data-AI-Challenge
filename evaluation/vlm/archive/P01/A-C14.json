@@ -1,0 +1,23 @@
+{
+  "seconds": 2.7623867080546916,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdict\": \"contradicts\",\n  \"reason\": \"There is a visible hole in the surface at the spot indicated by the arrow.\"\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 1144,
+      "candidatesTokenCount": 35,
+      "totalTokenCount": 1442,
+      "thoughtsTokenCount": 263
+    }
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "evidence_id": "ev-p02-1",
+    "source_type": "image",
+    "source_ref": "P02",
+    "claim": "outer clear/red lens features visible cracks and internal surface fractures near the lower center section",
+    "confidence": 0.0,
+    "attributes": {
+      "part": "rear left taillight assembly",
+      "visibility": "clearly visible",
+      "sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+      "model": "gemini-3.6-flash",
+      "confidence_status": "unscored"
+    }
+  },
+  {
+    "evidence_id": "ev-p02-2",
+    "source_type": "image",
+    "source_ref": "P02",
+    "claim": "intact silver body-colored bumper with embedded parking sensor and lower reflector strip, displaying light surface dirt near the bottom",
+    "confidence": 0.0,
+    "attributes": {
+      "part": "rear bumper",
+      "visibility": "partially visible",
+      "sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+      "model": "gemini-3.6-flash",
+      "confidence_status": "unscored"
+    }
+  },
+  {
+    "evidence_id": "ev-p02-3",
+    "source_type": "image",
+    "source_ref": "P02",
+    "claim": "intact silver hatch panel with chrome accent trim and vehicle emblem",
+    "confidence": 0.0,
+    "attributes": {
+      "part": "tailgate",
+      "visibility": "partially visible",
+      "sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+      "model": "gemini-3.6-flash",
+      "confidence_status": "unscored"
+    }
+  },
+  {
+    "evidence_id": "ev-p02-4",
+    "source_type": "image",
+    "source_ref": "P02",
+    "claim": "intact silver panel with aligned fuel filler door closed",
+    "confidence": 0.0,
+    "attributes": {
+      "part": "rear left quarter panel",
+      "visibility": "partially visible",
+      "sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+      "model": "gemini-3.6-flash",
+      "confidence_status": "unscored"
+    }
+  },
+  {
+    "evidence_id": "ev-p02-5",
+    "source_type": "image",
+    "source_ref": "P02",
+    "claim": "dark alloy wheel mounted with intact tire, partially shadowed inside the wheel well",
+    "confidence": 0.0,
+    "attributes": {
+      "part": "rear left wheel and tire",
+      "visibility": "partially visible",
+      "sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+      "model": "gemini-3.6-flash",
+      "confidence_status": "unscored"
+    }
+  }
+]

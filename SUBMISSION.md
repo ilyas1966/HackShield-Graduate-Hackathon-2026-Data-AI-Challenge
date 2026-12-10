@@ -66,3 +66,14 @@ Les routes attendues ont été figées avant toute exécution. A est la premièr
 | **Routes conformes** | | **2/4** | **2/4** | **4/4** |
 
 Le gain observé porte sur deux accords automatiques évités. Les trois versions ont orienté J29 vers la revue fraude. Ces quatre cas construits et étiquetés par l’équipe ne permettent pas d’estimer la précision en production. Sur les passages réussis, la latence moyenne mesurée était de 15,3 s pour C et 0,18 s pour B. Le coût estimé sur le palier gratuit était de 0 USD ; la facturation du compte n’a pas été vérifiée. La première tentative sur M83 a reçu une erreur 429. Les quatre décisions de C ont ensuite été vérifiées par rejeu hors ligne. [Résultats détaillés](evaluation/routing/paired-02/summary.json)
+
+Les six verdicts du pilote photo et les dix-huit jugements sur leurs justifications peuvent être réévalués hors ligne. Les données distribuées et les pièces à obtenir séparément sont précisées dans le [protocole du pilote photo](evaluation/vlm/README.md#reproduce-the-six-pair-pilot-offline).
+
+Le script de comparaison historique vérifie les empreintes du code utilisé pour l’expérience. Pour reproduire son tableau depuis cette branche, utiliser la révision figée avec les dépendances locales installées.
+
+```sh
+frozen=$(mktemp -d)
+git archive 4c35e11 | tar -x -C "$frozen"
+env -u GEMINI_API_KEY .venv/bin/python "$frozen/evaluation/routing/paired-02/score.py"
+cmp "$frozen/evaluation/routing/paired-02/summary.json" evaluation/routing/paired-02/summary.json
+```

@@ -1,0 +1,23 @@
+{
+  "seconds": 5.485628291964531,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"reason\": \"The provided evidence does not indicate whether the dark trim is continuous at the specific spot marked by the chalk arrow.\",\n  \"evidence_ids\": [\n    \"ev-p01-1\",\n    \"ev-p01-3\"\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 622,
+      "candidatesTokenCount": 76,
+      "totalTokenCount": 1379,
+      "thoughtsTokenCount": 681
+    }
+  }
+}

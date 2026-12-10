@@ -1,0 +1,23 @@
+{
+  "seconds": 2.6290506669320166,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"reason\": \"The rear window is not visible in the image.\"\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 1137,
+      "candidatesTokenCount": 31,
+      "totalTokenCount": 1267,
+      "thoughtsTokenCount": 99
+    }
+  }
+}

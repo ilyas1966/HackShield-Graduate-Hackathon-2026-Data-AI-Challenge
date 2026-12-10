@@ -1,0 +1,44 @@
+[
+  {
+    "evidence_id": "ev-p01-1",
+    "source_type": "image",
+    "source_ref": "P01",
+    "claim": "Small puncture hole or localized gouge near the lower edge near the wheel well, accompanied by light surface scratches and marked with white chalk arrows",
+    "confidence": 0.0,
+    "attributes": {
+      "part": "lower bumper panel",
+      "visibility": "Partially visible due to extreme close-up framing",
+      "sha256": "0eaa55a16b01cd54aaf84220786d93049d8e3698ef16400ecd29fc83848af9e6",
+      "model": "gemini-3.6-flash",
+      "confidence_status": "unscored"
+    }
+  },
+  {
+    "evidence_id": "ev-p01-2",
+    "source_type": "image",
+    "source_ref": "P01",
+    "claim": "Tread design is visible with no obvious punctures or deformation on the visible tread area",
+    "confidence": 0.0,
+    "attributes": {
+      "part": "tire",
+      "visibility": "Partially visible, cropped at the right frame edge",
+      "sha256": "0eaa55a16b01cd54aaf84220786d93049d8e3698ef16400ecd29fc83848af9e6",
+      "model": "gemini-3.6-flash",
+      "confidence_status": "unscored"
+    }
+  },
+  {
+    "evidence_id": "ev-p01-3",
+    "source_type": "image",
+    "source_ref": "P01",
+    "claim": "Dark matte trim beneath the body panel appears intact in the visible portion",
+    "confidence": 0.0,
+    "attributes": {
+      "part": "lower trim shield",
+      "visibility": "Partially visible at the lower left edge",
+      "sha256": "0eaa55a16b01cd54aaf84220786d93049d8e3698ef16400ecd29fc83848af9e6",
+      "model": "gemini-3.6-flash",
+      "confidence_status": "unscored"
+    }
+  }
+]

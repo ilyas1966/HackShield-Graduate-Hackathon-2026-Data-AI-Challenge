@@ -1,0 +1,23 @@
+{
+  "seconds": 8.20612591598183,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"observations\": [\n    {\n      \"part\": \"rear left taillight assembly\",\n      \"observation\": \"outer clear/red lens features visible cracks and internal surface fractures near the lower center section\",\n      \"visibility\": \"clearly visible\"\n    },\n    {\n      \"part\": \"rear bumper\",\n      \"observation\": \"intact silver body-colored bumper with embedded parking sensor and lower reflector strip, displaying light surface dirt near the bottom\",\n      \"visibility\": \"partially visible\"\n    },\n    {\n      \"part\": \"tailgate\",\n      \"observation\": \"intact silver hatch panel with chrome accent trim and vehicle emblem\",\n      \"visibility\": \"partially visible\"\n    },\n    {\n      \"part\": \"rear left quarter panel\",\n      \"observation\": \"intact silver panel with aligned fuel filler door closed\",\n      \"visibility\": \"partially visible\"\n    },\n    {\n      \"part\": \"rear left wheel and tire\",\n      \"observation\": \"dark alloy wheel mounted with intact tire, partially shadowed inside the wheel well\",\n      \"visibility\": \"partially visible\"\n    }\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 1126,
+      "candidatesTokenCount": 255,
+      "totalTokenCount": 1878,
+      "thoughtsTokenCount": 497
+    }
+  }
+}

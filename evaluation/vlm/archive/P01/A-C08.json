@@ -1,0 +1,23 @@
+{
+  "seconds": 3.2159054579678923,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdict\": \"supports\",\n  \"reason\": \"A small opening is visible on the dark trim beside the tyre, directly below the arrow marking.\"\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 1148,
+      "candidatesTokenCount": 37,
+      "totalTokenCount": 1391,
+      "thoughtsTokenCount": 206
+    }
+  }
+}

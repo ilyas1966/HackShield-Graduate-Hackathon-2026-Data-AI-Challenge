@@ -1,0 +1,23 @@
+{
+  "seconds": 2.1772432499565184,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"reason\": \"The rear lamps are not visible.\"\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 76,
+      "candidatesTokenCount": 28,
+      "totalTokenCount": 345,
+      "thoughtsTokenCount": 241
+    }
+  }
+}

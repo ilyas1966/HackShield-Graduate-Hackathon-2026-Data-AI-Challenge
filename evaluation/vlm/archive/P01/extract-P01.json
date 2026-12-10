@@ -1,0 +1,23 @@
+{
+  "seconds": 5.936743042198941,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"observations\": [\n    {\n      \"part\": \"lower bumper panel\",\n      \"observation\": \"Small puncture hole or localized gouge near the lower edge near the wheel well, accompanied by light surface scratches and marked with white chalk arrows\",\n      \"visibility\": \"Partially visible due to extreme close-up framing\"\n    },\n    {\n      \"part\": \"tire\",\n      \"observation\": \"Tread design is visible with no obvious punctures or deformation on the visible tread area\",\n      \"visibility\": \"Partially visible, cropped at the right frame edge\"\n    },\n    {\n      \"part\": \"lower trim shield\",\n      \"observation\": \"Dark matte trim beneath the body panel appears intact in the visible portion\",\n      \"visibility\": \"Partially visible at the lower left edge\"\n    }\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 1126,
+      "candidatesTokenCount": 184,
+      "totalTokenCount": 1963,
+      "thoughtsTokenCount": 653
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "seconds": 5.04855995811522,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdict\": \"contradicts\",\n  \"reason\": \"The left rear light lens cover is cracked.\"\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 1140,
+      "candidatesTokenCount": 28,
+      "totalTokenCount": 1584,
+      "thoughtsTokenCount": 416
+    }
+  }
+}

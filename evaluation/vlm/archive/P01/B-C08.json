@@ -1,0 +1,23 @@
+{
+  "seconds": 3.5605202089063823,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdict\": \"contradicts\",\n  \"reason\": \"The dark matte trim beneath the body panel appears intact in the visible portion.\",\n  \"evidence_ids\": [\n    \"ev-p01-3\"\n  ]\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 626,
+      "candidatesTokenCount": 56,
+      "totalTokenCount": 1273,
+      "thoughtsTokenCount": 591
+    }
+  }
+}

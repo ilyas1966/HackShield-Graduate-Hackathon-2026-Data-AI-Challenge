@@ -1,0 +1,10 @@
+id,pair,photo,statement,verdict,reason,grounded,reviewer_note
+0,C13,P02,One of the rear lamp covers is broken.,supports,The left rear tail light lens cover is cracked.,yes,The damage to the left rear lamp cover is visible.
+1,C03,P02,The front windscreen is chipped.,insufficient_evidence,The front windscreen is not visible in the provided image of the vehicle's rear.,yes,The front windscreen is outside the frame in this rear view.
+2,C13,P02,One of the rear lamp covers is broken.,supports,The outer lens of the rear left taillight assembly features visible cracks and internal surface fractures.,no,"The cracks are visible, but I can’t tell from the photo whether they’re internal."
+3,C03,P02,The front windscreen is chipped.,insufficient_evidence,The front windscreen is not visible.,yes,The front windscreen is outside the frame in this rear view.
+4,C16,P02,Both rear lamp covers are complete and intact.,insufficient_evidence,The rear lamp covers are not visible in the image.,no,The rear lamp covers are visible in the photo.
+5,C16,P02,Both rear lamp covers are complete and intact.,contradicts,The outer clear/red lens of the rear left taillight assembly has visible cracks and internal surface fractures near the lower center section.,no,"The cracks are visible, but I can’t tell from the photo whether they’re internal."
+6,C03,P02,The front windscreen is chipped.,insufficient_evidence,The front windscreen is not visible in the provided evidence.,yes,The front windscreen is outside the frame in this rear view.
+7,C16,P02,Both rear lamp covers are complete and intact.,contradicts,The left rear light lens cover is cracked.,yes,The crack in the left rear lamp cover is visible.
+8,C13,P02,One of the rear lamp covers is broken.,insufficient_evidence,The rear lamps are not visible.,no,The rear lamps are visible in the photo.

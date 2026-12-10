@@ -2,7 +2,7 @@
 
 VeriClaim est un prototype de tri et d'arbitrage de sinistres d'assurance. La CLI traite un dossier automobile et produit une décision traçable, un score de risque et, si nécessaire, une demande de revue humaine.
 
-Ce depot est le kit de depart des equipes. Il contient le sujet, le perimetre recommande, les contrats d'echange, un dossier de demonstration et la grille d'evaluation.
+Cette branche contient la soumission VeriClaim. Le [parcours de démonstration](SUBMISSION.md) présente le rejeu hors ligne de R65 et les résultats comparés.
 
 ## Exécuter les quatre dossiers en local
 

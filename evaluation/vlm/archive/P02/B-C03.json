@@ -1,0 +1,23 @@
+{
+  "seconds": 3.0725391670130193,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"reason\": \"The front windscreen is not visible in the provided evidence.\",\n  \"evidence_ids\": []\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 908,
+      "candidatesTokenCount": 40,
+      "totalTokenCount": 1120,
+      "thoughtsTokenCount": 172
+    }
+  }
+}

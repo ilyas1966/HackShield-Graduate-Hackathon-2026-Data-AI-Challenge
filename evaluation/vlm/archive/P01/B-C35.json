@@ -1,0 +1,23 @@
+{
+  "seconds": 2.180428583873436,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"verdict\": \"insufficient_evidence\", \"reason\": \"The visible evidence does not show or include the rear window.\", \"evidence_ids\": []}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 615,
+      "candidatesTokenCount": 33,
+      "totalTokenCount": 814,
+      "thoughtsTokenCount": 166
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "seconds": 4.188943709013984,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"reason\": \"The area indicated by the arrow is not visible to assess the continuity of the dark trim.\"\n}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 80,
+      "candidatesTokenCount": 39,
+      "totalTokenCount": 703,
+      "thoughtsTokenCount": 584
+    }
+  }
+}

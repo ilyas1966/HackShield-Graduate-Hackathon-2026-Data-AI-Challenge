@@ -1,0 +1,23 @@
+{
+  "seconds": 4.18497212510556,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"verdict\": \"insufficient_evidence\", \"reason\": \"The front windscreen is not visible.\"}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 73,
+      "candidatesTokenCount": 22,
+      "totalTokenCount": 608,
+      "thoughtsTokenCount": 513
+    }
+  }
+}

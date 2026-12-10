@@ -1,0 +1,7 @@
+pair,photo,statement,verdict,visual_reason,verdict_source,reason_source
+C03,P02,The front windscreen is chipped.,insufficient_evidence,The front windscreen is outside this rear view.,Reviewer agreement reported by team,Assistant-authored reference note
+C08,P01,"There is a small opening in the dark trim beside the tyre, below the arrow.",supports,A small dark opening is visible in the trim below the arrow next to the tyre.,Reviewer agreement reported by team,Assistant-authored reference note
+C13,P02,One of the rear lamp covers is broken.,supports,The lower clear section of the outer rear lamp has a jagged opening.,Reviewer agreement reported by team,Assistant-authored reference note
+C14,P01,The dark trim is continuous at the spot indicated by the arrow.,contradicts,The opening below the arrow interrupts the trim.,Reviewer agreement reported by team,Assistant-authored reference note
+C16,P02,Both rear lamp covers are complete and intact.,contradicts,One visible rear lamp cover has a jagged opening in its lower clear section.,Reviewer agreement reported by team,Assistant-authored reference note
+C35,P01,The rear window is cracked.,insufficient_evidence,The close-up shows trim and a tyre; the rear window is outside the frame.,Reviewer agreement reported by team,Assistant-authored reference note

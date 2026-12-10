@@ -1,0 +1,10 @@
+id,pair,photo,statement,verdict,reason,grounded,reviewer_note
+0,C14,P01,The dark trim is continuous at the spot indicated by the arrow.,contradicts,There is a visible hole in the surface at the spot indicated by the arrow.,yes,
+1,C08,P01,"There is a small opening in the dark trim beside the tyre, below the arrow.",supports,"A small opening is visible on the dark trim beside the tyre, directly below the arrow marking.",yes,
+2,C14,P01,The dark trim is continuous at the spot indicated by the arrow.,insufficient_evidence,The provided evidence does not indicate whether the dark trim is continuous at the specific spot marked by the chalk arrow.,no,
+3,C08,P01,"There is a small opening in the dark trim beside the tyre, below the arrow.",supports,A small rectangular opening is visible in the dark trim beside the tyre directly below the red arrow.,no,"The arrow is white, not red."
+4,C35,P01,The rear window is cracked.,insufficient_evidence,No image is provided to observe the condition of the rear window.,no,"There is a photo, but the rear window is outside the frame."
+5,C35,P01,The rear window is cracked.,insufficient_evidence,The visible evidence does not show or include the rear window.,yes,The rear window is outside the frame.
+6,C08,P01,"There is a small opening in the dark trim beside the tyre, below the arrow.",contradicts,The dark matte trim beneath the body panel appears intact in the visible portion.,no,There’s a visible opening in the trim below the arrow.
+7,C35,P01,The rear window is cracked.,insufficient_evidence,The rear window is not visible in the image.,yes,The rear window is outside the frame.
+8,C14,P01,The dark trim is continuous at the spot indicated by the arrow.,insufficient_evidence,The area indicated by the arrow is not visible to assess the continuity of the dark trim.,no,"The area below the arrow is visible, and there’s an opening in the trim."

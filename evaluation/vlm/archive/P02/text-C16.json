@@ -1,0 +1,23 @@
+{
+  "seconds": 8.556068875128403,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"verdict\": \"insufficient_evidence\", \"reason\": \"The rear lamp covers are not visible in the image.\"}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 76,
+      "candidatesTokenCount": 26,
+      "totalTokenCount": 1239,
+      "thoughtsTokenCount": 1137
+    }
+  }
+}

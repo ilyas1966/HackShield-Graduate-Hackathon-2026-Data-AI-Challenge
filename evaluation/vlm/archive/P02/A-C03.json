@@ -1,0 +1,23 @@
+{
+  "seconds": 2.0733699589036405,
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"verdict\": \"insufficient_evidence\", \"reason\": \"The front windscreen is not visible in the provided image of the vehicle's rear.\"}"
+            }
+          ]
+        }
+      }
+    ],
+    "modelVersion": "gemini-3.6-flash",
+    "usageMetadata": {
+      "promptTokenCount": 1137,
+      "candidatesTokenCount": 32,
+      "totalTokenCount": 1306,
+      "thoughtsTokenCount": 137
+    }
+  }
+}
