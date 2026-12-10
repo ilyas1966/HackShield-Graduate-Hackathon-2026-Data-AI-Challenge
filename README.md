@@ -1,5 +1,7 @@
 # VeriClaim Hackathon
 
+**[Download the final technical report (PDF, 16 pages)](https://raw.githubusercontent.com/ilyas1966/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/e55dcd8611651ab5ad5a0393f937be2485fc92dc/report/VeriClaim-Technical-Report.pdf)**
+
 VeriClaim est un prototype de tri et d'arbitrage de sinistres d'assurance. La CLI traite un dossier automobile et produit une décision traçable, un score de risque et, si nécessaire, une demande de revue humaine.
 
 ## Local claims review desk
