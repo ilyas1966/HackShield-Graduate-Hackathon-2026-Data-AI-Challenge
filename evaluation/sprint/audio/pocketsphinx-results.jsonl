@@ -1,0 +1,2 @@
+{"file": "door-broken.wav", "model": "pocketsphinx-5.1.1/en-us", "segments": [{"start_ms": 30, "end_ms": 1100, "text": "a door is broken"}], "status": "review", "route": "human_review", "expected": "automatic", "seconds": 1.895, "comparisons": []}
+{"file": "door-intact.wav", "model": "pocketsphinx-5.1.1/en-us", "segments": [{"start_ms": 30, "end_ms": 1100, "text": "a door is intact"}], "status": "review", "route": "human_review", "expected": "human_review", "seconds": 0.436, "comparisons": []}

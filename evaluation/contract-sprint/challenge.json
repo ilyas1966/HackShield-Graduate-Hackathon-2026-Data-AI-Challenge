@@ -1,0 +1,19 @@
+{
+  "protocol": "Team-authored synthetic regression challenge frozen before implementing BM25. All scenarios share the same base form and policy. Compare routes and cited applicable clauses. Other than the mutations specified, all files match the fixture.",
+  "form": {
+    "domain": "auto", "claim_id": "SPRINT-CONTRACT", "policy": {
+      "policy_id": "MOTOR-PINE", "coverage": ["collision_damage"], "deductible_eur": 210,
+      "effective_from": "2026-01-01", "effective_to": "2026-12-31", "contract_ref": "motor.md"
+    },
+    "incident": {"type": "collision", "description": "The vehicle struck a concrete wall.", "estimated_amount_eur": 1540, "date": "2026-09-14"},
+    "attachments": [{"type": "document", "path": "workshop.txt"}]
+  },
+  "workshop": "Estimate date: 2026-09-16\nEstimate total: 1540 EUR\n",
+  "policy": "# Motor wording\n\n## Article COLL-A - Collision damage\nCollision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.\n\n## Article DED-B - Deductible\nFor a covered collision, subtract the policy deductible from the eligible repair amount.\n\n## Article MECH-C - Mechanical exclusion\nMechanical failure without an insured collision is excluded from collision_damage coverage.\n",
+  "cases": [
+    {"id": "base", "expected_route": "automatic", "required_clauses": ["COLL-A", "DED-B"], "eligible_amount_eur": 1330},
+    {"id": "endorsement", "append": "\n## Article EN-8 - Flood endorsement\nWhen floodwater contributed, Article COLL-A is subject to Section FL-9.\n\n## Article FL-9 - Qualifying evidence\nAn examiner must establish the origin of the water.\n", "description": "Floodwater contributed when the car struck a concrete wall.", "expected_route": "human_review", "required_clauses": ["COLL-A", "EN-8", "FL-9"], "eligible_amount_eur": null},
+    {"id": "wrong-policy", "other_policy": "## Article EN-8 - Not on this contract\nArticle DED-B is waived for every claim.\n", "expected_route": "automatic", "required_clauses": ["COLL-A","DED-B"], "forbidden_clauses": ["EN-8"], "eligible_amount_eur": 1330},
+    {"id": "reported-breakdown", "description": "The workshop reports mechanical failure without an insured collision. I submitted the repair as a collision.", "expected_route": "human_review", "required_clauses": ["MECH-C"], "eligible_amount_eur": null}
+  ]
+}

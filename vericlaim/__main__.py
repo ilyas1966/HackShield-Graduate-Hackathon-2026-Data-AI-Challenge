@@ -2,7 +2,7 @@ import argparse
 import json
 import sys
 from pathlib import Path
-from tempfile import NamedTemporaryFile
+from .storage import save_store
 
 from .contextual import evidence_packet, packet_digest
 from .decision import decide
@@ -13,20 +13,6 @@ from .extract import build_store
 DEFAULT_DATASET = Path(__file__).resolve().parents[1] / "data" / "synthetic-dataset"
 
 
-def save_store(path, store):
-    """Replace the destination only once the complete JSON has been written."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False)
-    temporary_path = Path(tmp.name)
-    try:
-        with tmp:
-            json.dump(store, tmp, ensure_ascii=False, indent=2, allow_nan=False)
-            tmp.write("\n")
-        temporary_path.replace(path)
-    finally:
-        temporary_path.unlink(missing_ok=True)
-
-
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Triage a synthetic VeriClaim claim locally.")
     commands = parser.add_subparsers(dest="command", required=True)
@@ -35,6 +21,8 @@ def main(argv=None):
     run.add_argument("--dataset", type=Path, default=DEFAULT_DATASET, help="Batch dataset or standalone claim directory")
     run.add_argument("--save-store", type=Path, metavar="FILE", help="Write the evidence used for this decision")
     run.add_argument("--authorized-payment-record", type=Path, help="Claim-scoped operator-authorized local ledger export")
+    run.add_argument("--specialists", action="store_true", help="Enable policy retrieval and multimodal review")
+    run.add_argument("--audio", type=Path, action="append", default=[], help="Dossier-relative WAV statement")
     verification = run.add_mutually_exclusive_group()
     verification.add_argument("--verify-photos", action="store_true", help="Send real photos and the incident description to Gemini")
     verification.add_argument("--photo-records", type=Path, help="Use saved direct photo assessments offline")
@@ -69,6 +57,9 @@ def main(argv=None):
                     raise ClaimError("invalid_input", "Recordings must be an array of objects.")
             store = build_store(args.dataset, args.claim_id, include_images=not args.no_images,
                                 verify_photos=args.verify_photos or records is not None, photo_records=records, payment_path=args.authorized_payment_record)
+            if args.specialists or args.audio or any(item["role"] == "audio_statement" for item in store["attachment_manifest"]):
+                from .analysis import enrich_store
+                enrich_store(store, args.dataset, args.audio)
         else:
             store = json.loads(args.store.read_text(encoding="utf-8"))
         if args.command in ("context-packet", "context-review"):

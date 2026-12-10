@@ -1,0 +1,120 @@
+[
+  {
+    "case": "base",
+    "expected_route": "automatic",
+    "route": "human_review",
+    "amount_eur": null,
+    "expected_amount_eur": 1330,
+    "matches": false,
+    "clauses": [
+      "DED-B",
+      "MECH-C",
+      "COLL-A"
+    ],
+    "required_retrieved": true,
+    "foreign_clauses": [],
+    "status": "review",
+    "inference": {
+      "mode": "local",
+      "model_id": "qwen2.5-0.5b-instruct-q4_k_m.gguf:sha256:74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "packet_sha256": "bc2297e4ce11fa926b56af8501f80d0ea844e010ab0ba39cf576668513a7d6cf",
+      "question": {
+        "question": "What is the deductible amount for this collision incident?",
+        "policy_passage": "ev-clause-ded-b@0-88",
+        "claim_fact": "ev-form-amount"
+      },
+      "failure": null
+    },
+    "seconds": 2.31,
+    "replay_identical": true
+  },
+  {
+    "case": "endorsement",
+    "expected_route": "human_review",
+    "route": "human_review",
+    "amount_eur": null,
+    "expected_amount_eur": null,
+    "matches": true,
+    "clauses": [
+      "EN-8",
+      "DED-B",
+      "MECH-C",
+      "COLL-A",
+      "FL-9"
+    ],
+    "required_retrieved": true,
+    "foreign_clauses": [],
+    "status": "review",
+    "inference": {
+      "mode": "local",
+      "model_id": "qwen2.5-0.5b-instruct-q4_k_m.gguf:sha256:74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "packet_sha256": "e570bda3128d6e3408658cce6e7d4d998c802e73d8824a3502e6895b6959165f",
+      "question": {
+        "question": "What is the deductible amount for this claim based on the policy terms?",
+        "policy_passage": "ev-clause-en-8@0-71",
+        "claim_fact": "ev-repair-estimate"
+      },
+      "failure": null
+    },
+    "seconds": 2.075,
+    "replay_identical": true
+  },
+  {
+    "case": "wrong-policy",
+    "expected_route": "automatic",
+    "route": "human_review",
+    "amount_eur": null,
+    "expected_amount_eur": 1330,
+    "matches": false,
+    "clauses": [
+      "DED-B",
+      "MECH-C",
+      "COLL-A"
+    ],
+    "required_retrieved": true,
+    "foreign_clauses": [],
+    "status": "review",
+    "inference": {
+      "mode": "local",
+      "model_id": "qwen2.5-0.5b-instruct-q4_k_m.gguf:sha256:74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "packet_sha256": "bc2297e4ce11fa926b56af8501f80d0ea844e010ab0ba39cf576668513a7d6cf",
+      "question": {
+        "question": "What is the deductible amount for this collision incident?",
+        "policy_passage": "ev-clause-ded-b@0-88",
+        "claim_fact": "ev-form-amount"
+      },
+      "failure": null
+    },
+    "seconds": 1.872,
+    "replay_identical": true
+  },
+  {
+    "case": "reported-breakdown",
+    "expected_route": "human_review",
+    "route": "human_review",
+    "amount_eur": null,
+    "expected_amount_eur": null,
+    "matches": true,
+    "clauses": [
+      "MECH-C",
+      "DED-B",
+      "COLL-A"
+    ],
+    "required_retrieved": true,
+    "foreign_clauses": [],
+    "status": "review",
+    "inference": {
+      "mode": "local",
+      "model_id": "qwen2.5-0.5b-instruct-q4_k_m.gguf:sha256:74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "packet_sha256": "3f7c78fdd08aa7b1d4d7b5079c4046712039213593d0826d8056656905da7b19",
+      "question": {
+        "question": "What is the exclusion clause for mechanical failure without an insured collision?",
+        "policy_passage": "ev-clause-mech-c@0-91",
+        "claim_fact": "ev-form-incident"
+      },
+      "failure": null
+    },
+    "seconds": 1.953,
+    "replay_identical": true
+  }
+]

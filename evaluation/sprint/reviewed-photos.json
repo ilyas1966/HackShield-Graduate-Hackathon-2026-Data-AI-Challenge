@@ -1,0 +1,74 @@
+[
+  {
+    "claim": "DEMO-C03",
+    "route": "human_review",
+    "fraud_score": 0.0,
+    "source_mode": "recorded",
+    "comparisons": [
+      {
+        "statement": "The front windscreen is chipped.",
+        "statement_ref": "claims.json#/0/incident/description",
+        "source_id": "ev-form-incident",
+        "photo_id": "ev-image-1",
+        "photo_sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+        "verdict": "insufficient_evidence",
+        "reason": "The front windscreen is not visible in the provided image of the vehicle's rear.",
+        "grounded": true,
+        "mode": "recorded",
+        "visible_part": null,
+        "location": null,
+        "damage_description": null,
+        "model_version": "gemini-3.6-flash"
+      }
+    ],
+    "same_replay": true
+  },
+  {
+    "claim": "DEMO-C13",
+    "route": "human_review",
+    "fraud_score": 0.0,
+    "source_mode": "recorded",
+    "comparisons": [
+      {
+        "statement": "One of the rear lamp covers is broken.",
+        "statement_ref": "claims.json#/2/incident/description",
+        "source_id": "ev-form-incident",
+        "photo_id": "ev-image-1",
+        "photo_sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+        "verdict": "supports",
+        "reason": "The left rear tail light lens cover is cracked.",
+        "grounded": true,
+        "mode": "recorded",
+        "visible_part": "tail light lens cover",
+        "location": "left rear",
+        "damage_description": "The left rear tail light lens cover is cracked.",
+        "model_version": "gemini-3.6-flash"
+      }
+    ],
+    "same_replay": true
+  },
+  {
+    "claim": "DEMO-C16",
+    "route": "human_review",
+    "fraud_score": 0.0,
+    "source_mode": "recorded",
+    "comparisons": [
+      {
+        "statement": "Both rear lamp covers are complete and intact.",
+        "statement_ref": "claims.json#/4/incident/description",
+        "source_id": "ev-form-incident",
+        "photo_id": "ev-image-1",
+        "photo_sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+        "verdict": "contradicts",
+        "reason": "The left rear light lens cover is cracked.",
+        "grounded": true,
+        "mode": "recorded",
+        "visible_part": "light lens cover",
+        "location": "left rear",
+        "damage_description": "The left rear light lens cover is cracked.",
+        "model_version": "gemini-3.6-flash"
+      }
+    ],
+    "same_replay": true
+  }
+]

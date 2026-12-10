@@ -1,0 +1,8 @@
+{
+  "workshop_statement": "The door is broken.",
+  "samples": [
+    {"file": "door-broken.wav", "spoken": "The door is broken.", "expected": "supports", "route": "automatic"},
+    {"file": "door-intact.wav", "spoken": "The door is intact.", "expected": "contradicts", "route": "human_review"}
+  ],
+  "source": "Two team-generated synthetic English PCM WAV statements, macOS Samantha, 145 words/minute, 16 kHz mono. Development smoke checks only."
+}

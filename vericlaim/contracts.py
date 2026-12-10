@@ -6,6 +6,7 @@ from decimal import Decimal, localcontext
 from pathlib import Path
 
 from .errors import ClaimError
+from .pdf_pages import read_pdf_pages
 
 
 CLAUSE_ID = r"[A-Za-z0-9][A-Za-z0-9._-]{0,79}"
@@ -37,6 +38,13 @@ TOPICS = {
     "fraud review": r"\b(?:fraud|contradictions)\b",
     "deductible": r"\b(?:deductible|excess|franchise)\b",
 }
+
+def normalize_clause_heading(line):
+    """Recognize printed Article, Clause and Section headings as well as Markdown."""
+    if re.match(r"^(?:Article|Clause|Section)\s+", line, re.I) and HEADING.fullmatch("## " + line):
+        return "## " + line
+    return line
+
 
 
 # Section titles may narrow an otherwise supported rule. Accept neutral
@@ -106,8 +114,18 @@ def clause_rows(dataset, policy, source_ref, *, standalone, attached_refs=()):
             data = document.read(4_000_001)
         if len(data) > 4_000_000:
             return unavailable("The contract exceeds the supported document size.")
-        lines = data.decode("utf-8").splitlines()
-    except (OSError, UnicodeError):
+        locations = []
+        if data.startswith(b"%PDF-"):
+            lines = []
+            for page, (method, contents) in enumerate(read_pdf_pages(data), 1):
+                for text, confidence in contents:
+                    if confidence < 0.8:
+                        return unavailable(f"Uncertain OCR on policy page {page} requires human review.")
+                    locations.append((page, method, confidence))
+                    lines.append(normalize_clause_heading(text))
+        else:
+            lines = [normalize_clause_heading(line) for line in data.decode("utf-8-sig").splitlines()]
+    except (OSError, UnicodeError, ClaimError):
         return unavailable(f"The bound contract {ref} is missing or unreadable.")
     headings = [i for i, line in enumerate(lines) if line.startswith("## ")]
     if not headings or any(line.strip() and not re.fullmatch(r"# [^#].*", line) for line in lines[:headings[0]]):
@@ -130,6 +148,10 @@ def clause_rows(dataset, policy, source_ref, *, standalone, attached_refs=()):
         rows.append({"evidence_id": f"ev-clause-{slug}", "source_type": "contract",
                      "source_ref": f"{ref}#L{start + 1}-L{end}", "claim": body, "confidence": 1.0,
                      "attributes": {"clause_id": clause_id, "title": title, "document_sha256": digest}})
+        if locations:
+            rows[-1]["confidence"] = min(v[2] for v in locations[start:end])
+            rows[-1]["attributes"].update(first_page=locations[start][0], last_page=locations[end-1][0],
+                                           extraction_methods=sorted({v[1] for v in locations[start:end]}))
     rows.append({"evidence_id": "ev-contract-index", "source_type": "contract", "source_ref": ref,
                  "claim": "Clause inventory extracted from the bound policy wording.", "confidence": 1.0,
                  "attributes": {"retrieval_version": 2, "clause_ids": sorted(identifiers), "document_sha256": digest,

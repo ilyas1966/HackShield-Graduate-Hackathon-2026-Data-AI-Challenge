@@ -1,0 +1,104 @@
+[
+  {
+    "case": "base",
+    "expected_route": "automatic",
+    "route": "automatic",
+    "amount_eur": 1330,
+    "expected_amount_eur": 1330,
+    "matches": true,
+    "clauses": [
+      "DED-B",
+      "MECH-C",
+      "COLL-A"
+    ],
+    "required_retrieved": true,
+    "foreign_clauses": [],
+    "status": "ok",
+    "inference": {
+      "mode": "deterministic",
+      "model_id": "none",
+      "packet_sha256": "bc2297e4ce11fa926b56af8501f80d0ea844e010ab0ba39cf576668513a7d6cf",
+      "question": null,
+      "failure": null
+    },
+    "seconds": 0.174,
+    "replay_identical": true
+  },
+  {
+    "case": "endorsement",
+    "expected_route": "human_review",
+    "route": "human_review",
+    "amount_eur": null,
+    "expected_amount_eur": null,
+    "matches": true,
+    "clauses": [
+      "EN-8",
+      "DED-B",
+      "MECH-C",
+      "COLL-A",
+      "FL-9"
+    ],
+    "required_retrieved": true,
+    "foreign_clauses": [],
+    "status": "review",
+    "inference": {
+      "mode": "deterministic",
+      "model_id": "none",
+      "packet_sha256": "e570bda3128d6e3408658cce6e7d4d998c802e73d8824a3502e6895b6959165f",
+      "question": null,
+      "failure": null
+    },
+    "seconds": 0.213,
+    "replay_identical": true
+  },
+  {
+    "case": "wrong-policy",
+    "expected_route": "automatic",
+    "route": "automatic",
+    "amount_eur": 1330,
+    "expected_amount_eur": 1330,
+    "matches": true,
+    "clauses": [
+      "DED-B",
+      "MECH-C",
+      "COLL-A"
+    ],
+    "required_retrieved": true,
+    "foreign_clauses": [],
+    "status": "ok",
+    "inference": {
+      "mode": "deterministic",
+      "model_id": "none",
+      "packet_sha256": "bc2297e4ce11fa926b56af8501f80d0ea844e010ab0ba39cf576668513a7d6cf",
+      "question": null,
+      "failure": null
+    },
+    "seconds": 0.207,
+    "replay_identical": true
+  },
+  {
+    "case": "reported-breakdown",
+    "expected_route": "human_review",
+    "route": "automatic",
+    "amount_eur": 1330,
+    "expected_amount_eur": null,
+    "matches": false,
+    "clauses": [
+      "MECH-C",
+      "DED-B",
+      "COLL-A"
+    ],
+    "required_retrieved": true,
+    "foreign_clauses": [],
+    "status": "ok",
+    "inference": {
+      "mode": "deterministic",
+      "model_id": "none",
+      "packet_sha256": "3f7c78fdd08aa7b1d4d7b5079c4046712039213593d0826d8056656905da7b19",
+      "question": null,
+      "failure": null
+    },
+    "seconds": 0.244,
+    "replay_identical": true
+  }
+]

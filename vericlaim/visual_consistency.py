@@ -32,7 +32,7 @@ GLOBAL_CLEAR = re.compile(
 )
 
 
-def _assertions(description):
+def view_assertions(description):
     """Return a single unambiguous damage state per named view in the declaration."""
     text = unicodedata.normalize("NFKD", description.casefold())
     text = "".join(c for c in text if not unicodedata.combining(c))
@@ -68,7 +68,7 @@ def visual_conflicts(evidences, form, min_confidence):
     incident = form["attributes"]
     if incident["type"] != "collision" or form["confidence"] < min_confidence:
         return {}
-    assertions = _assertions(incident["description"])
+    assertions = view_assertions(incident["description"])
     conflicts = {}
     for evidence in evidences:
         if evidence["source_type"] != "image" or evidence["confidence"] < min_confidence:
@@ -115,7 +115,7 @@ EXTERIOR = re.compile(
 CONDITION = re.compile(r"\b(chipped|shattered|smashed|split|opening|hole|continuous|fissur\w*|brise\w*)\b")
 
 
-def _visual_scope(incident):
+def visual_scope(incident):
     if incident.get("type") != "collision":
         return "incidental"
     text = unicodedata.normalize("NFKD", incident["description"].casefold())
@@ -141,7 +141,7 @@ def audit_photo_assessments(assessments, incident):
     conflicts = {}
     unresolved = {}
     supporting = []
-    scope = _visual_scope(incident)
+    scope = visual_scope(incident)
     for assessment in assessments:
         validate_grounding_review(assessment)
         if scope == "incidental":

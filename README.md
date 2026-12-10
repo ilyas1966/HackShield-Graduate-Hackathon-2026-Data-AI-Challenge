@@ -2,7 +2,27 @@
 
 VeriClaim est un prototype de tri et d'arbitrage de sinistres d'assurance. La CLI traite un dossier automobile et produit une décision traçable, un score de risque et, si nécessaire, une demande de revue humaine.
 
-Cette branche contient la soumission VeriClaim. Le [parcours de démonstration](SUBMISSION.md) présente le rejeu hors ligne de R65 et les résultats comparés.
+## Local claims review desk
+
+The development branch `codex/emergency-integration` adds a React review desk, a FastAPI service and optional offline specialists. The published submission is frozen at `d46e5278133ac1631a2a07d941e098e245461807`. The historical four-case comparison and R65 replay are documented in [SUBMISSION.md](SUBMISSION.md).
+
+From the repository root, use Python 3.11 or newer for the complete application. Install Poppler and English Tesseract for native and scanned PDF processing. Use Node 22.12 or newer for the frontend.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000
+```
+
+In a second terminal, from the same repository root:
+
+```sh
+cd frontend
+npm ci
+npm run dev -- --host 127.0.0.1 --port 5173
+```
+
+Open [the local review desk](http://127.0.0.1:5173). Select CLM-SYN-001, run analysis, inspect the estimate and policy citations, then preview and download the decision letter. Open R65 for the archived, source-free contextual replay. The desk can also accept a new synthetic dossier. Model files are optional. Keep this single-user application on loopback. [API, model setup, evaluation and limitations](evaluation/sprint/README.md) · [Implemented architecture](ARCHITECTURE.md#development-branch-implementation)
 
 ## Exécuter les quatre dossiers en local
 

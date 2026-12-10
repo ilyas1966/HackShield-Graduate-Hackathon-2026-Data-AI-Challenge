@@ -1,0 +1,26 @@
+{
+  "source_image": "01102020_094657image929398.jpg",
+  "comparisons": [
+    {
+      "statement": "The left rear lamp cover is cracked.",
+      "statement_ref": "claim.json#/incident/description",
+      "source_id": "ev-form-incident",
+      "photo_id": "ev-image-2",
+      "photo_sha256": "49de2f881ebdccc94b94013945e0fc78a91455bedc30f5faf7697097ceb796ee",
+      "verdict": "contradicts",
+      "reason": "the left rear lamp cover is cracked",
+      "grounded": false,
+      "mode": "live_local",
+      "visible_part": "the left rear lamp cover",
+      "location": "rear",
+      "damage_description": "cracked",
+      "model_version": "llama.cpp/gguf:9d4612de6a42214499e301494a3ecc2be0abdd9de44e663bda63f1152fad1bf4+d1eb8b6b23979205fdf63703ed10f788131a3f812c7b1f72e0119d5d81295150"
+    }
+  ],
+  "mode": "live_local",
+  "status": "review",
+  "route": "human_review",
+  "fraud_score": 0.0,
+  "seconds": 79.674,
+  "replay_identical": true
+}

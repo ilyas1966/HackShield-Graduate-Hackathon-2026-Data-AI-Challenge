@@ -126,5 +126,11 @@ def decide(store):
         result.update(_covered_collision(evidence, confidence, contract["eligible_amount_eur"]))
     if "context_review" in store or "context_failure" in store:
         apply_context_review(result, store)
+    expects_audio = any(item["role"] == "audio_statement" for item in store.get("attachment_manifest", []))
+    if (store.get("specialist_version") == 1 or expects_audio or any(e["source_type"] == "audio" for e in evidence.values())) and "specialist_findings" not in store:
+        raise ClaimError("invalid_input", "A specialist-enabled dossier requires saved findings.")
+    if "specialist_findings" in store:
+        from .specialists import apply_specialists
+        apply_specialists(result, store)
     validate_citations(result, store)
     return result

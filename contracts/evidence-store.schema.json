@@ -9,6 +9,22 @@
   }],
   "not": { "required": ["context_review", "context_failure"] },
   "properties": {
+    "specialist_version": { "const": 1 },
+    "specialist_findings": {
+      "type": "array", "minItems": 1, "maxItems": 3,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["stage", "mode", "status", "summary", "citations", "details"],
+        "properties": {
+          "stage": { "enum": ["contract", "audio", "vision"] },
+          "mode": { "type": "string", "minLength": 1 },
+          "status": { "enum": ["ok", "review", "failed"] },
+          "summary": { "type": "string", "minLength": 1 },
+          "citations": { "type": "array", "items": { "type": "string" } },
+          "details": { "type": "object" }
+        }
+      }
+    },
     "context_failure": {
       "type": "object", "additionalProperties": false,
       "required": ["packet_sha256", "code", "message", "requested_model", "prompt_version"],
@@ -58,8 +74,8 @@
         "properties": {
           "source_ref": { "type": "string", "minLength": 1 },
           "declared_type": { "type": ["string", "null"] },
-          "format": { "enum": ["text", "pdf", "svg", "png", "jpeg", "webp", "unknown"] },
-          "role": { "enum": ["repair_estimate", "damage_image", "policy_contract", "unknown"] },
+          "format": { "enum": ["text", "pdf", "svg", "png", "jpeg", "webp", "wav", "unknown"] },
+          "role": { "enum": ["repair_estimate", "damage_image", "policy_contract", "audio_statement", "unknown"] },
           "status": { "enum": ["classified", "unclassified", "unavailable"] },
           "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
         }
