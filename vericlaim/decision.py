@@ -124,7 +124,7 @@ def decide(store):
         )
     else:
         result.update(_covered_collision(evidence, confidence, contract["eligible_amount_eur"]))
-    if "context_review" in store:
+    if "context_review" in store or "context_failure" in store:
         apply_context_review(result, store)
     validate_citations(result, store)
     return result

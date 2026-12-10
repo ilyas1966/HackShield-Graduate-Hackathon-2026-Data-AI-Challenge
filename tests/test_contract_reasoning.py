@@ -118,3 +118,26 @@ class ContractReasoningTests(unittest.TestCase):
         result, _ = self.run_claim()
         self.assertEqual(result["route"], "human_review")
         self.assertIn("ambiguous", result["explanation"].lower())
+
+    def test_frozen_contract_retrieval_challenge(self):
+        original = self.contract.read_text()
+        scenarios = [
+            ("ordinary", "", "automatic", {"MOTOR.14", "EXCESS_7"}),
+            ("paraphrase", "\n## Article E19 - Excess\nThe insured bears the first portion of each loss.",
+             "human_review", {"EXCESS_7", "E19"}),
+            ("linked exception", "\n## Article S12 - Special conditions\nThis provision overrides Article EXCESS_7. See Section Q28."
+             "\n## Section Q28 - Municipal vehicles\nThe insured owes nothing for this class of vehicle.",
+             "human_review", {"EXCESS_7", "S12", "Q28"}),
+            ("negated amendment", "\n## Article V17 - Exception\nClause MOTOR.14 does not apply to hired vehicles.",
+             "human_review", {"MOTOR.14", "V17"}),
+        ]
+        for name, extra, route, expected in scenarios:
+            with self.subTest(name=name):
+                self.contract.write_text(original + "\n" + extra)
+                result, store = self.run_claim()
+                self.assertEqual(result["route"], route)
+                self.assertTrue(expected <= set(store["contract_finding"]["citations"]), result["citations"])
+                self.assertEqual("eligible_amount_eur" in result, route == "automatic")
+                self.contract.unlink()
+                replay = subprocess.check_output([sys.executable, "-m", "vericlaim", "replay", self.saved], cwd=ROOT)
+                self.assertEqual(json.loads(replay), result)

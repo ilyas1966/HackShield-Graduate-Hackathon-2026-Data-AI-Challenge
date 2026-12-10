@@ -171,3 +171,11 @@ L’option `run --authorized-payment-record /chemin/export.json` accepte une seu
 ```
 
 Une mention explicite en anglais dans le devis (par exemple « This repair was already reimbursed under claim OLD-51. ») demande une vérification humaine. Pour une revue spécialisée, il faut une écriture réglée correspondant à la référence antérieure, au montant du devis, à la ligne « Repair reference: JOB-82 » et à la plaque déclarée par le demandeur et l’atelier. Les statuts possibles sont `settled`, `pending` et `reversed`. Une absence de correspondance sur cette écriture laisse le remboursement signalé à vérifier. Le rejeu utilise exclusivement les preuves enregistrées.
+
+### Revue contextuelle interrompue
+
+Avec `context-review --gemini --save-store`, une indisponibilité de Gemini, une sortie mal formée ou une citation invalide produit un store de revue. Le champ `context_failure` contient le motif, le modèle demandé, la version du prompt et l’empreinte du paquet de preuves. La décision est transmise en revue humaine sans montant accordé. Une revue fraude déjà justifiée conserve sa priorité. La commande `replay` reproduit ce résultat hors ligne. Pour réessayer, utiliser le store B original comme entrée.
+
+### Renvois dans le contrat
+
+Le moteur recherche les clauses pertinentes dans le contrat lié à la police et suit les renvois explicites de type `Article`, `Clause` ou `Section` avec un identifiant. Il retrouve aussi un avenant qui mentionne la clause applicable. Les clauses liées sont citées avec leurs identifiants, résolus vers les lignes du document dans l’EvidenceStore. Un renvoi supplémentaire à interpréter entraîne une revue humaine. Les tests couvrent un avenant indirect, une exception avec négation, une variante lexicale et un contrat ordinaire. Ce périmètre reste limité aux contrats structurés pris en charge.

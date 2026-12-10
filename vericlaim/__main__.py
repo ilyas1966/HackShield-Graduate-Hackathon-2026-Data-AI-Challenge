@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
-from .contextual import evidence_packet
+from .contextual import evidence_packet, packet_digest
 from .decision import decide
 from .errors import ClaimError
 from .extract import build_store
@@ -72,7 +72,7 @@ def main(argv=None):
         else:
             store = json.loads(args.store.read_text(encoding="utf-8"))
         if args.command in ("context-packet", "context-review"):
-            if not isinstance(store, dict) or "context_review" in store:
+            if not isinstance(store, dict) or "context_review" in store or "context_failure" in store:
                 raise ClaimError("invalid_input", "Expected a baseline store for the contextual comparison.")
             if args.command == "context-packet":
                 decide(store)
@@ -81,10 +81,22 @@ def main(argv=None):
             if args.save_store.resolve() == args.store.resolve() or (args.record and args.save_store.resolve() == args.record.resolve()):
                 raise ClaimError("invalid_input", "Use a separate destination for the arm C store.")
             if args.gemini:
-                from .gemini_context import request_context
+                from .gemini_context import MODEL, request_context
 
                 decide(store)
-                store["context_review"], store["context_metrics"] = request_context(evidence_packet(store))
+                try:
+                    review, metrics = request_context(evidence_packet(store))
+                    candidate = dict(store, context_review=review, context_metrics=metrics)
+                    decide(candidate)
+                    store = candidate
+                except ClaimError as error:
+                    # The baseline passed arbitration above. Only the provider output is new.
+                    code = "invalid_model_response" if error.code == "invalid_input" else error.code
+                    message = (str(error) if code == "context_unavailable" else
+                               "Gemini returned a review that failed evidence validation.")
+                    store["context_failure"] = {"packet_sha256": packet_digest(store), "code": code,
+                                                "message": message, "requested_model": MODEL,
+                                                "prompt_version": "context-v1"}
             else:
                 store["context_review"] = json.loads(args.record.read_text(encoding="utf-8"))
         decision = decide(store)

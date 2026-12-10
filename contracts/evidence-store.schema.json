@@ -7,7 +7,19 @@
     "if": { "required": ["schema_version"], "properties": { "schema_version": { "const": 2 } } },
     "then": { "required": ["attachment_manifest", "contract_finding", "stage_outcomes"] }
   }],
+  "not": { "required": ["context_review", "context_failure"] },
   "properties": {
+    "context_failure": {
+      "type": "object", "additionalProperties": false,
+      "required": ["packet_sha256", "code", "message", "requested_model", "prompt_version"],
+      "properties": {
+        "packet_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "code": { "enum": ["context_unavailable", "invalid_model_response", "citation_invalid"] },
+        "message": { "type": "string", "minLength": 1 },
+        "requested_model": { "type": "string", "minLength": 1 },
+        "prompt_version": { "const": "context-v1" }
+      }
+    },
     "context_review": {
       "type": "object", "additionalProperties": false,
       "required": ["packet_sha256", "model_version", "prompt_version", "findings"],

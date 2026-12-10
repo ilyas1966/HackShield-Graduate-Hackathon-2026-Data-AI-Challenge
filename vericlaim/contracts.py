@@ -1,4 +1,5 @@
 """Index a policy document and resolve decision questions using stored text only."""
+from collections import defaultdict, deque
 import hashlib
 import re
 from decimal import Decimal, localcontext
@@ -8,7 +9,7 @@ from .errors import ClaimError
 
 
 CLAUSE_ID = r"[A-Za-z0-9][A-Za-z0-9._-]{0,79}"
-HEADING = re.compile(rf"^##\s+(?:Clause\s+|Article\s+)?({CLAUSE_ID})\s+[-–—:]\s+(.+?)\s*$", re.I)
+HEADING = re.compile(rf"^##\s+(?:(?:Clause|Article|Section)\s+)?({CLAUSE_ID})\s+[-–—:]\s+(.+?)\s*$", re.I)
 # A conservative controlled policy language. Retrieval may find other wording;
 # only these interpretations may authorize a substantive automatic outcome.
 RULE_TEXT = {
@@ -131,9 +132,33 @@ def clause_rows(dataset, policy, source_ref, *, standalone, attached_refs=()):
                      "attributes": {"clause_id": clause_id, "title": title, "document_sha256": digest}})
     rows.append({"evidence_id": "ev-contract-index", "source_type": "contract", "source_ref": ref,
                  "claim": "Clause inventory extracted from the bound policy wording.", "confidence": 1.0,
-                 "attributes": {"clause_ids": sorted(identifiers), "document_sha256": digest,
+                 "attributes": {"retrieval_version": 2, "clause_ids": sorted(identifiers), "document_sha256": digest,
                                 "policy_id": policy.get("policy_id")}})
     return rows
+
+
+def linked_clauses(clauses, seeds):
+    """Follow named references in either direction within the bound policy."""
+    identifiers = {row["attributes"]["clause_id"] for row in clauses}
+    neighbors = defaultdict(set)
+    reference = re.compile(rf"\b(?:clause|article|section)\s+({CLAUSE_ID})", re.I)
+    for row in clauses:
+        source = row["attributes"]["clause_id"]
+        wording = row["attributes"]["title"] + " " + row["claim"]
+        for match in reference.finditer(wording):
+            target = match[1]
+            if target not in identifiers:
+                target = target.rstrip(".")
+            if target in identifiers:
+                neighbors[source].add(target)
+                neighbors[target].add(source)
+    seen = set(seeds)
+    queue = deque(seeds)
+    while queue:
+        for target in neighbors[queue.popleft()] - seen:
+            seen.add(target)
+            queue.append(target)
+    return sorted(seen.difference(seeds))
 
 
 def contract_finding(evidences, fraud, consistency, failures=(), *, version=2):
@@ -199,6 +224,11 @@ def contract_finding(evidences, fraud, consistency, failures=(), *, version=2):
             issues.append(f"No applicable clause establishes the {question} rule.")
         elif len(rows) > 1 or not rows[0][1]:
             issues.append(f"The {question} wording requires review before applying the policy.")
+    if binding.get("retrieval_version") == 2:
+        linked = linked_clauses(clauses, citations)
+        if linked:
+            citations.extend(linked)
+            issues.append("Linked policy wording requires review before applying the cited clauses.")
     if unknown:
         issues.append("Unclassified policy wording requires an applicability review.")
         # Use a document inventory citation for the unresolved scope, leaving unrelated

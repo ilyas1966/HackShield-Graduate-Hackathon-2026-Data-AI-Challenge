@@ -10,12 +10,26 @@ def evidence_packet(store):
     return {key: store[key] for key in keys if key in store}
 
 
-def apply_context_review(decision, store):
-    record = store["context_review"]
+def packet_digest(store):
     packet = json.dumps(evidence_packet(store), ensure_ascii=False, sort_keys=True,
                         separators=(",", ":"), allow_nan=False).encode()
-    if record["packet_sha256"] != hashlib.sha256(packet).hexdigest():
+    return hashlib.sha256(packet).hexdigest()
+
+
+def apply_context_review(decision, store):
+    failure = store.get("context_failure")
+    record = failure or store["context_review"]
+    if record["packet_sha256"] != packet_digest(store):
         raise ClaimError("invalid_input", "Context recording belongs to a different evidence packet.")
+
+    if failure:
+        decision["context_failure"] = failure
+        if decision["route"] == "automatic":
+            decision.update(route="human_review", decision="undetermined", needs_human_review=True,
+                            confidence=0.0, explanation="A reviewer must assess coverage.")
+            decision.pop("eligible_amount_eur", None)
+        decision["explanation"] += " Contextual review failed: " + failure["message"]
+        return
 
     rows = {row["evidence_id"]: row for row in store["evidences"]}
     for finding in record["findings"]:
