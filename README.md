@@ -4,7 +4,7 @@ VeriClaim est un prototype de tri et d'arbitrage de sinistres d'assurance. La CL
 
 ## Local claims review desk
 
-The development branch `codex/emergency-integration` adds a React review desk, a FastAPI service and optional offline specialists. The published submission is frozen at `d46e5278133ac1631a2a07d941e098e245461807`. The historical four-case comparison and R65 replay are documented in [SUBMISSION.md](SUBMISSION.md).
+The judge-facing branch is `BRANCH_Ar-Pharazôn`. Its verified application release is [`cf84e2c`](https://github.com/ilyas1966/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/commit/cf84e2cb3605f62de8c6b93b9b5fd76c6842cc96). From a fresh GitHub clone of that commit, all 102 Python tests and both browser tests passed. R65 reproduced the archived decision with network access blocked and both API keys unset. The [submission guide](SUBMISSION.md) includes the four-case comparison and offline replay instructions.
 
 From the repository root, use Python 3.11 or newer for the complete application. Install Poppler and English Tesseract for native and scanned PDF processing. Use Node 22.12 or newer for the frontend.
 
